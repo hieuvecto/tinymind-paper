@@ -1,5 +1,7 @@
 # TinyMind v1.1 · Text-to-image retrieval
 
+[**Read the v1.1 technical report**](https://doi.org/10.5281/zenodo.25630292) · [Evidence snapshot used in the report](https://github.com/hieuvecto/tinymind-paper/tree/611d76d0545eb6292555ab1ec792052a66306b9d)
+
 Can a learned projection align frozen text and image encoders? How much CPU time can we save when adding images to the gallery? These experiments measure whether a caption retrieves a relevant image at rank one (Recall@1). They do not establish general knowledge transfer.
 
 ## Key findings
@@ -77,4 +79,8 @@ Intervals condition on fitted heads and gallery competitors. Repeated captions, 
 
 ## Citation and reuse
 
-Use [CITATION.cff](CITATION.cff) or cite Hieu Phuoc Truong, *When Is Latent Reuse Enough? Cross-Modal Alignment, Token Merging, and the Limits of CPU-Efficient Retrieval*, TinyMind v1.1 technical report and research evidence. Identify the experiments used and the SHA-256 of SHA256SUMS. No v1.1 DOI is asserted. Credit the upstream authors in [INPUTS.md](INPUTS.md). See [license scope](LICENSING.md) for MIT code, CC BY 4.0 documentation and exclusions. No blanket data license applies.
+Truong, H. P. (2026). *When Is Latent Reuse Enough? Cross-Modal Alignment, Token Merging, and the Limits of CPU-Efficient Retrieval* (Version 1.1). Zenodo. [10.5281/zenodo.25630292](https://doi.org/10.5281/zenodo.25630292)
+
+The DOI identifies the report. When citing the research evidence, also include the experiment IDs and the SHA-256 digest of `SHA256SUMS` for the snapshot you used. See [CITATION.cff](CITATION.cff) for citation metadata.
+
+Credit the upstream authors in [INPUTS.md](INPUTS.md). See [license scope](LICENSING.md) for MIT code, CC BY 4.0 documentation and exclusions. No blanket data license applies.

@@ -215,7 +215,7 @@ def main():
         entries.append(f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {name}\n")
     assert Path("SHA256SUMS").read_bytes() == "".join(entries).encode(), "Inventory or checksum mismatch"
     payload = "".join(line for line in entries if not line.endswith("  replay.py\n"))
-    assert hashlib.sha256(payload.encode()).hexdigest() == "937fad48786c1a83428de7199e7aea7aed7c800b7809905184211143c3bf1897", "Unexpected payload"
+    assert hashlib.sha256(payload.encode()).hexdigest() == "4a87ec1a5d32981e36c7f92a5eafb4b2906c0f4241e12501a6b827e9dc6f00db", "Unexpected payload"
     expected = {
         "012a": F, "013a": F, "015a": I, "015b": P, "016a": F, "016b": F,
         "016c": I, "016d": I, "017a": I, "018a": F, "018b": P, "018c": F,
