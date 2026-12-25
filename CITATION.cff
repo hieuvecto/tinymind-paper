@@ -6,3 +6,19 @@ version: "1.1"
 authors:
   - family-names: Truong
     given-names: Hieu Phuoc
+    orcid: "https://orcid.org/0009-0001-9575-3237"
+repository-code: "https://github.com/hieuvecto/tinymind-paper"
+preferred-citation:
+  type: report
+  title: "When Is Latent Reuse Enough? Cross-Modal Alignment, Token Merging, and the Limits of CPU-Efficient Retrieval"
+  authors:
+    - family-names: Truong
+      given-names: Hieu Phuoc
+      orcid: "https://orcid.org/0009-0001-9575-3237"
+  version: "1.1"
+  year: 2026
+  date-released: "2026-12-25"
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25630292"
+  url: "https://doi.org/10.5281/zenodo.25630292"
