@@ -1,0 +1,23 @@
+{
+  "first_attempt": {
+    "status": "INVALID",
+    "stage": "deployment",
+    "error": "ValueError"
+  },
+  "first_revision": "revision-withheld",
+  "replay_revision": "revision-withheld",
+  "reason": "JSON default float64 changed normalization precision versus native float32 student vectors.",
+  "diagnostic_fingerprints": {
+    "default_float64_matches": false,
+    "restored_float32_matches": true
+  },
+  "byte_identical_archive_hashes": {
+    "016b_groups.csv": "2cd4ef60b2207d6a0345bb217c1fecbab2d5adb63084f420b33b317c1e3a0920",
+    "016b_metrics.csv": "118aa1fe854ed8ba14d9d21b5b88789b18452b58eddab2f94e31f4d687669bd8",
+    "016b_training_loss.csv": "1c869e33778541c1d5293f3d6e6e1f80fdcf8cc9be8f2e570cabda5b62a0d9ba",
+    "016b_parity.csv": "37cbbdd5f3703acb2f13dcb6f97e6d1d6a7b8e7cac67e9e57530a3b67b0fb6f5",
+    "016b_inputs.json": "df6bb14de65e3f989cb5ba838478946a3a6d706130272b2890aac843f8fe7acf"
+  },
+  "matching_fit_fingerprints": 42,
+  "scientific_decisions_unchanged": true
+}

@@ -1,0 +1,26 @@
+{
+  "provenance/original_text.zip": {
+    "bytes": 2340801,
+    "sha256": "4992ddc8110e9aa49da5bf698522b0c8f11c448814a488584ee6bf040e5137e7"
+  },
+  "data/README.md": {
+    "bytes": 2719,
+    "sha256": "7f875f9480417cff6832733c94b53bc2e8712f454cebd5e6aed94041ee4911df"
+  },
+  "data/build_summary.json": {
+    "bytes": 233,
+    "sha256": "bf9f4db86b6c38d0b8bb381af72b117b8f611c3a7ec5ccfef8dc2bd56050bd04"
+  },
+  "data/dev_metadata.csv": {
+    "bytes": 315389,
+    "sha256": "8265c8bf3a7455aee49f7b56cd35158fbcdae8b543b8f2d178657bded35eb8e5"
+  },
+  "data/test_metadata.csv": {
+    "bytes": 314250,
+    "sha256": "acb1d59a68c7056288eee4c65e1035bd2b188db2c3651b5f471dfe8bac384f7e"
+  },
+  "data/train_metadata.csv": {
+    "bytes": 1883348,
+    "sha256": "1433edf3b9ff638e8504adee125bc76924b5676de71bc43be264892140931d22"
+  }
+}

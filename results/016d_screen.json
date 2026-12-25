@@ -1,0 +1,148 @@
+{
+  "primary": "INCONCLUSIVE",
+  "quality": "FAIL",
+  "contrasts": {
+    "Large_minus_Small": {
+      "delta": -0.004333333333333331,
+      "ci95": [
+        -0.030333333333333334,
+        0.021
+      ],
+      "per_draw_delta": {
+        "61601": -0.005,
+        "61602": -0.006000000000000001,
+        "61603": -0.0019999999999999996
+      }
+    },
+    "Large_minus_T": {
+      "delta": -0.06699999999999999,
+      "ci95": [
+        -0.10666666666666667,
+        -0.029666666666666668
+      ],
+      "per_draw_delta": {
+        "61601": -0.063,
+        "61602": -0.069,
+        "61603": -0.069
+      }
+    },
+    "Large_minus_Large_D": {
+      "delta": -0.026000000000000002,
+      "ci95": [
+        -0.05200000000000001,
+        1.3877787807612508e-20
+      ],
+      "per_draw_delta": {
+        "61601": -0.025000000000000005,
+        "61602": -0.02,
+        "61603": -0.033
+      }
+    },
+    "Large_minus_Large_SHUFFLED": {
+      "delta": 0.04566666666666666,
+      "ci95": [
+        0.020000000000000007,
+        0.073
+      ],
+      "per_draw_delta": {
+        "61601": 0.045,
+        "61602": 0.049,
+        "61603": 0.04300000000000001
+      }
+    }
+  },
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 61604,
+  "cost": "PASS",
+  "replacement_candidate": false,
+  "large_speedup": 9.08818069128874,
+  "large_deployment_ratio": 0.13856976782046884,
+  "speed_pass": true,
+  "size_pass": true,
+  "isolation": {
+    "Small_61601": {
+      "ranking_sha256": "4d32b4bcd9c5e5df58fe112cfb25bfd9e1ff30d3bd5c674d7e9052f69a25e05d",
+      "identical": true,
+      "isolation": {
+        "mount_namespace": "mnt:[4026532340]",
+        "denied_reads": {
+          "dinov2_weights": 2,
+          "source_dinov2_cache": 2,
+          "coco_dinov2_cache": 2,
+          "incremental_dinov2_cache": 2,
+          "teacher_gallery": 2
+        }
+      }
+    },
+    "Large_61601": {
+      "ranking_sha256": "2e72497bf02750bb42280d4d3c5c0999bb2d9fe411e63741eef94a9fbf82f931",
+      "identical": true,
+      "isolation": {
+        "mount_namespace": "mnt:[4026532344]",
+        "denied_reads": {
+          "dinov2_weights": 2,
+          "source_dinov2_cache": 2,
+          "coco_dinov2_cache": 2,
+          "incremental_dinov2_cache": 2,
+          "teacher_gallery": 2
+        }
+      }
+    },
+    "Small_61602": {
+      "ranking_sha256": "a861ac6bbb5c95bb53d68c92423a2e63eb41c55a8165afe1569c11d8997b0312",
+      "identical": true,
+      "isolation": {
+        "mount_namespace": "mnt:[4026532344]",
+        "denied_reads": {
+          "dinov2_weights": 2,
+          "source_dinov2_cache": 2,
+          "coco_dinov2_cache": 2,
+          "incremental_dinov2_cache": 2,
+          "teacher_gallery": 2
+        }
+      }
+    },
+    "Large_61602": {
+      "ranking_sha256": "d93d5556ba4bca3466c0399cf349ceb482e1d02a5f7d84606f12b6dfa61ac99d",
+      "identical": true,
+      "isolation": {
+        "mount_namespace": "mnt:[4026532349]",
+        "denied_reads": {
+          "dinov2_weights": 2,
+          "source_dinov2_cache": 2,
+          "coco_dinov2_cache": 2,
+          "incremental_dinov2_cache": 2,
+          "teacher_gallery": 2
+        }
+      }
+    },
+    "Small_61603": {
+      "ranking_sha256": "90348be54cd20d98abbacdaa715ab3449bee034d9180ddcfa7f6e98d414a35e6",
+      "identical": true,
+      "isolation": {
+        "mount_namespace": "mnt:[4026532349]",
+        "denied_reads": {
+          "dinov2_weights": 2,
+          "source_dinov2_cache": 2,
+          "coco_dinov2_cache": 2,
+          "incremental_dinov2_cache": 2,
+          "teacher_gallery": 2
+        }
+      }
+    },
+    "Large_61603": {
+      "ranking_sha256": "a3381764fbc607df9562333d5eae8b757527c9fa2f706e9e92251386837026c9",
+      "identical": true,
+      "isolation": {
+        "mount_namespace": "mnt:[4026532357]",
+        "denied_reads": {
+          "dinov2_weights": 2,
+          "source_dinov2_cache": 2,
+          "coco_dinov2_cache": 2,
+          "incremental_dinov2_cache": 2,
+          "teacher_gallery": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "image_workers": {
+    "T": {
+      "cold_load_seconds": 3.8505685089994586,
+      "deployment": {
+        "backbone_state_bytes": 88226304,
+        "head_bytes": 101632,
+        "preprocessing_metadata_bytes": 436
+      },
+      "preprocessing": "{\n  \"crop_size\": {\n    \"height\": 224,\n    \"width\": 224\n  },\n  \"do_center_crop\": true,\n  \"do_convert_rgb\": true,\n  \"do_normalize\": true,\n  \"do_rescale\": true,\n  \"do_resize\": true,\n  \"image_mean\": [\n    0.485,\n    0.456,\n    0.406\n  ],\n  \"image_processor_type\": \"BitImageProcessor\",\n  \"image_std\": [\n    0.229,\n    0.224,\n    0.225\n  ],\n  \"resample\": 3,\n  \"rescale_factor\": 0.00392156862745098,\n  \"size\": {\n    \"shortest_edge\": 256\n  }\n}\n",
+      "isolation": {},
+      "peak_rss_kib": 539952,
+      "latency_p50_seconds": 0.1627261565004119,
+      "latency_p95_seconds": 0.186873636700011,
+      "deployed_bytes": 88328372
+    },
+    "S": {
+      "cold_load_seconds": 1.7278786820006644,
+      "deployment": {
+        "backbone_state_bytes": 3756752,
+        "head_bytes": 152320,
+        "preprocessing_metadata_bytes": 170
+      },
+      "preprocessing": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+      "isolation": {
+        "mount_namespace": "mnt:[4026532295]",
+        "denied_reads": {
+          "dinov2_weights": 2,
+          "dinov2_activations": 2,
+          "teacher_gallery": 2
+        }
+      },
+      "peak_rss_kib": 298460,
+      "latency_p50_seconds": 0.010245278999718721,
+      "latency_p95_seconds": 0.013567413199780273,
+      "deployed_bytes": 3909242
+    }
+  },
+  "common_text": {
+    "minilm_manifest_file_bytes": 91336289,
+    "cached_query_rows": 1000,
+    "shared_text_projection_bytes": 101376,
+    "cached_projected_query_bytes": 256000,
+    "historical_text_encoding": "EXP008A logs/008a_encoding.log: 2280 MiniLM rows in 11.31 s",
+    "cached_full_retrieval_seconds": {
+      "T": [
+        0.00706899400029215,
+        0.007550496000476414,
+        0.010197755999797664
+      ],
+      "S": [
+        0.006945142000404303,
+        0.007044957999823964,
+        0.00737635799941927
+      ]
+    }
+  },
+  "source_mobile_load_and_inference_seconds": 7.995669641000404,
+  "cached_teacher_full_basis_fit_seconds": 0.15058827500024563,
+  "fold_validation_and_full_head_fit_seconds": 1.0075950099999318,
+  "teacher_supervision": "Historical source DINOv2 cache reused; building it is an offline prerequisite."
+}

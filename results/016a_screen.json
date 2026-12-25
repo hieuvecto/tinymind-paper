@@ -1,0 +1,53 @@
+{
+  "quality": "FAIL",
+  "efficiency": "PASS",
+  "contrasts": {
+    "S-T": {
+      "delta": -0.078,
+      "ci95": [
+        -0.11900000000000002,
+        -0.038000000000000006
+      ]
+    },
+    "S-D": {
+      "delta": 0.01,
+      "ci95": [
+        -0.014999999999999998,
+        0.036
+      ]
+    },
+    "S-C": {
+      "delta": 0.022000000000000002,
+      "ci95": [
+        0.0,
+        0.043
+      ]
+    },
+    "S-SHUFFLED": {
+      "delta": 0.10399999999999998,
+      "ci95": [
+        0.07,
+        0.14
+      ]
+    }
+  },
+  "image_targets_added_value": false,
+  "recommend_replacement": false,
+  "latency_speedup": 15.883038080747186,
+  "standalone": {
+    "ranks_identical": true,
+    "max_gallery_element_error": 5.551115123125783e-16,
+    "isolation": {
+      "mount_namespace": "mnt:[4026532295]",
+      "denied_reads": {
+        "dinov2_weights": 2,
+        "dinov2_activations": 2,
+        "teacher_gallery": 2
+      }
+    }
+  },
+  "parity_max_error": 0.0,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 161031,
+  "conditioning": "fixed reused gallery and fixed fits"
+}

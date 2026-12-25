@@ -1,0 +1,100 @@
+{
+  "historical_coverage": {
+    "006a": {
+      "images": 1100,
+      "captions": 5500
+    },
+    "008a": {
+      "images": 456,
+      "captions": 2280
+    },
+    "011a": {
+      "images": 456,
+      "captions": 2280
+    },
+    "015b": {
+      "images": 1000,
+      "captions": 5000
+    }
+  },
+  "historical_input_sha256": {
+    "cache/006a/006a_index.json": "5a2079065bf185cd5f008cc2e26076be3b3e9ebbf3812ed82b56adc8995e47e7",
+    "manifests/006a_dataset_manifest.json": "75ae68cc473af07c51c911c625a9853f8e0b29439e681612d56d14e88af8de58",
+    "cache/008a/008a_index.json": "98b5576d31c9b1fbf44f408e48d0be1e12f793af88b1f26b5d5d2054bcede22e",
+    "manifests/008a_dataset.json": "b5a16061a7cdbd1b87ece69395bda47b6d24d745830b974907b2fd1904977859",
+    "cache/011a/011a_index.json": "58ccec4597c753a34af03fe815f649dbb38e5cfc0df89f41bb00f231cd652e75",
+    "manifests/011a_dataset.json": "8bafc25ecec32cc209f79405b6754b593aef6e246cdf88b563eba89806ef55d7",
+    "manifests/015b_index.json": "46da38ab6f8c54711601d95ccc596fb0b84ebc4f81c88bfeb99dc830886e14c5",
+    "manifests/015b_selection_manifest.json": "ec093df7f2258d5337f270d7b25107c349b5f0b1cf30e703b921574089f9a556",
+    "COCO_annotation_archive": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268"
+  },
+  "official_files": {
+    "train/metadata.csv": {
+      "bytes": 1883348,
+      "sha256": "1433edf3b9ff638e8504adee125bc76924b5676de71bc43be264892140931d22"
+    },
+    "Flickr_8k.trainImages.txt": {
+      "bytes": 154678,
+      "sha256": "e330ddd5156a4c2d2e2b67bc587e70e588f2d132bd8a10dc54dcb71e58115d8e"
+    },
+    "dev/metadata.csv": {
+      "bytes": 315389,
+      "sha256": "8265c8bf3a7455aee49f7b56cd35158fbcdae8b543b8f2d178657bded35eb8e5"
+    },
+    "Flickr_8k.devImages.txt": {
+      "bytes": 25801,
+      "sha256": "18ba829f47f6df1cb830bf7f0506e2ddf333818925299babbd1bbcaf50fdc504"
+    },
+    "test/metadata.csv": {
+      "bytes": 314250,
+      "sha256": "acb1d59a68c7056288eee4c65e1035bd2b188db2c3651b5f471dfe8bac384f7e"
+    },
+    "Flickr_8k.testImages.txt": {
+      "bytes": 25775,
+      "sha256": "c0924146c131458ceba45da59670fe9520eadce1e5cafffa16a817672a9b1f17"
+    },
+    "README.md": {
+      "bytes": 2719,
+      "sha256": "7f875f9480417cff6832733c94b53bc2e8712f454cebd5e6aed94041ee4911df"
+    },
+    "build_summary.json": {
+      "bytes": 233,
+      "sha256": "bf9f4db86b6c38d0b8bb381af72b117b8f611c3a7ec5ccfef8dc2bd56050bd04"
+    }
+  },
+  "official_counts": {
+    "train": 6000,
+    "dev": 1000,
+    "test": 1000
+  },
+  "official_dev_test_checks": "2,000 IDs, 10,000 captions and pinned JPEG digests; historical RGB for 300",
+  "metadata_exclusions": {
+    "duplicate_caption": 136,
+    "duplicate_ID": 800
+  },
+  "metadata_candidates": 5064,
+  "candidate_JPEG_bytes": 698063622,
+  "published_tree_sha256": "c8afae6d5a66bfb2040f4bd9d6277b5fdad5ccc268621ff9b66168c06fb74085",
+  "after_RGB_and_dedup_exclusions": {
+    "duplicate_caption": 71,
+    "duplicate_JPEG": 1
+  },
+  "eligible_additions": 4992,
+  "selected_unique_additions": 4952,
+  "feasible_budgets": [
+    800,
+    1600,
+    3200,
+    4800
+  ],
+  "skipped_budgets": {},
+  "downloaded_bytes": 698063622,
+  "elapsed_seconds": 194.21873551499812,
+  "private_selection_sha256": "51b8ee112c99ad442aec6f70043652fd21d794782a4744040bc6fcf8911229e1",
+  "selected_payload_ledger_sha256": "bf64e16f1d80662f154f133fb99a31ba658dbb536bc5ba9498f5b615097340c6",
+  "draw_sha256": {
+    "61601": "40bae929fd29384a19143b2033b9ef241789841259dc68bf9ac5b6339d1b5e22",
+    "61602": "9fed98fe2dd141ac0e44233d4eae60c7ec00235e4b99e5fd385abfdb686bb05f",
+    "61603": "69e180609d7396354ad67b965cf15d8132d2da7208b96e358c981c07d6dabbbe"
+  }
+}

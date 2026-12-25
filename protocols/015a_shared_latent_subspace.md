@@ -1,0 +1,48 @@
+> **Historical private record.** Commands and prerequisites below describe the original checkout. They cannot be assumed to run in this export. Use the [public Quick Start](../README.md#quick-start) and see [historical dependencies](../REFERENCES.md).
+
+# EXP015A · Shared latent subspace
+
+## Question and claim boundary
+
+Can a low-dimensional paired training space transfer from Flickr8k to COCO more effectively than variance-preserving compression followed by alignment? This is exploratory because both cohorts and the original encoder pairing have been examined before. The primary candidate is M3 (regularized CCA). Its only primary comparator is the Flickr8k-validation winner of M1/M2. No endpoint, result or competitor can replace this comparison.
+
+## Frozen inputs and cohorts
+
+Start from `revision-withheld`. Read the previously verified EXP006A Flickr8k and EXP008A COCO numerical caches, exact text-free indices, historical model/dataset manifests and EXP008A precision CSV from the pinned tree. Validate all six files per cache against the historical SHA-256 ledgers and apply existing EXP006A/008A cache structure, identity and order checks. Use DINOv2 small (revision `ed25f3a31f01632728cabb09d1542f84ab7b0056`) image embeddings and MiniLM (revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`) caption embeddings. Each is 384-dimensional. No model load, encoder execution, new selection, source text or data access. The historical CLIP arrays may be read by the cache verifier only.
+
+Flickr8k fit pool is the first 800 verified image records. For each PCG64 seed 60611, 60612, 60613 use the original ordered permutation of those 800 IDs and take its first n pairs, caption ordinal 0 only. The historical Flickr8k dev and test partitions are unused. Use the untouched EXP008A COCO validation gallery of 200 images and all 1,000 associated captions in their original order. COCO train and validation do not fit anything. Keep historical multi-positive caption-class relevance, stable descending cosine rank and gallery index as tie break.
+
+## Design and train-only lock
+
+Primary: n=256, d=32, Flickr8k-to-COCO zero-shot text-to-image, R@1. Full secondary grid: n in {64,128,256,800}, d in {8,16,32,64,128}, all six methods and three seeds. For internal 3-fold validation, split each ordered seed-specific fit prefix into three contiguous, nearly equal chunks with array_split. The original order is already randomized. Hold each chunk out in turn. Any caption of its image follows its original image ID. Fit on caption 0 from the other two chunks and score all five captions per validation image against only that fold's images. Recompute relevance on those images from the pinned caption classes. Weight validation R@1 and MRR by caption count across the folds. No label information beyond Flickr8k training-pool membership and caption equivalence is used.
+
+Select each tuned method's hyperparameter independently per seed, n and d, using R@1, then MRR for ties within 1e-12, then preference for the largest regularization. Pick a single primary comparator by mean Flickr8k validation R@1 across the three fixed seeds at n=256, d=32, then mean MRR, then M1 in a tie. Apply each method's own chosen hyperparameter and refit on the whole seed-specific prefix. Write the full validation grid, skips, pair/fold fingerprints and baseline to disk before reading/scoring COCO and never update the lock using COCO data. M6 inherits the paired M3 parameter and has its own deterministic training derangement. Score both M1 and M2 on COCO regardless of which comparator was locked.
+
+## Methods
+
+Use centered float64 data and consistent L2-normalized cosine retrieval. The historical safe norm floor is 1e-12.
+
+- M1, PCA + scaled Procrustes: separate unwhitened centered PCA scores, historical deterministic basis signs. Fit the historical scaled Procrustes text-to-image map on unnormalized scores. The global positive scale is stored and does not affect cosine ranks.
+- M2, PCA + Ridge: use the same separate PCA. Fit a no-intercept text-to-image ridge map on L2-unit training scores. Use weight matrix `solve(X.T X + lambda I, X.T Y)`, with absolute lambda candidates 10, 1, 0.1, 0.01 in that order. Normalize projected queries before mapping and use cosine on resulting vectors.
+- M3, regularized CCA: use compact centered SVD on each modality with the rank tolerance below. For each supported score-axis variance v, whiten with `(v + lambda * trace(C)/p)^(-1/2)`, where `C` is that modality's sample covariance and p is its input width. Use lambda in {1, 0.1, 0.01, 0.001}, same relative value on both sides. Compute an economy SVD of the whitened cross-covariance in compact coordinates and keep the leading d canonical pairs. Fold the whitener into each feature-to-canonical projection. Score the two canonical variates without singular-value weighting. Log rank, retained-axis condition numbers and minimum retained coupled singular value.
+- M4, PLS-SVD: use the leading paired left/right singular directions of centered cross-covariance, without variance scaling, using compact within-view SVD bases. Project both modalities into their respective paired coordinates without singular-value weighting. It is symmetric in fitting (PLS-SVD, no regression or asymmetric deflation). Retrieval still uses text as query.
+- M5, random projection + Ridge: center with training means, then project through independent Gaussian QR bases (positive R diagonal convention), and use the same Ridge fitting and candidates as M2. Fix each random projection across lambda candidates. This is a compression control with paired alignment.
+- M6, shuffled-pair regularized CCA: the same M3 regularization, with a deterministic cyclic derangement of paired training image rows. Keep within-modality basis and covariance identical. Never shuffle gallery relevance. PCG64 control streams use SeedSequence([15051, seed, n, d, fold, stream]) with folds 0–2 for validation or 3 for refit, streams 0 and 1 for M5 text/image and 2 for M6. M6 has no independent validation or selection.
+
+Rank uses `s > s[0] * max(shape) * eps64`. Require d <= both centered effective ranks of the smallest validation folds and refit for all methods, with an additional d <= coupled cross-covariance rank for shared decomposition methods. Log seed, method, condition, fold/candidate, reason and rank for every skipped configuration. An unexpected exception or nonfinite output is a failure, not an outcome. Record deployed arrays and scalar count and byte size (both means, projections, any map, M1 scale). CCA whitening is included in its fused projection arrays. Record fitting/temporary factors separately via process peak RSS. Report validation, final fit, projection and scoring times separately.
+
+## Historical parity and control checks
+
+After writing the Flickr8k-only lock and before accepting any new COCO scores, replay historical EXP008A frozen Procrustes at n=256, d=64 using original PCA, map, scale, gallery and relevance. Match seed-specific R@1, R@5, R@10, MRR, mAP and median rank against the exact archived CSV with absolute tolerance 1e-12. The archived R@1 values are 0.120, 0.134 and 0.112 (mean 0.122). A parity failure stops candidate scoring. Repair only a diagnosed implementation failure and preserve evidence of failures.
+
+Compute analytic uniform-ranking R@1 by mean relevant count divided by gallery size. Flag primary M6 for investigation if its mean R@1 is at least chance + 2 pp or at least primary M3. Verify its pairing fingerprints, no fixed points, split disjointness, and source-only fitting. A failed control-integrity or leakage check invalidates the experiment. A strong but verified control does not automatically prove leakage. Report it and qualify the interpretation. M4/M5/M6 never set or rescue the primary decision.
+
+## Inference, budget and outputs
+
+Average the five R@1 query indicators for each original COCO image per method/seed. For the primary difference, subtract the locked baseline per seed/image and then average seed differences per image. With PCG64 seed 15061 draw 5,000 bootstrap resamples of the 200 image identities with replacement. Use the same draws across contrasts and percentile 2.5%/97.5% limits. Hold the entire gallery and the seed set fixed. Report per-seed results and absolute pp differences, without independent-caption or independent-seed inference. Secondary conditions are descriptive. Keep a text-free per-image primary R@1 indicator-count table for reconstructing the interval.
+
+PASS if observed delta >= +2 pp and lower CI > 0. FAIL if upper CI < +2 pp. INCONCLUSIVE otherwise. INVALID if material leakage, unresolved historical parity, missing/invalid primary data other than a separately reported budget interruption, or invalid numerical results. Secondary outcomes cannot rescue FAIL.
+
+Plan for two to four hours CPU wall time, hard stop at four hours, one BLAS thread, no GPU or network. Validate and lock on source only, ordered primary, primary controls, other dimensions at 256, other sample sizes at 32, remaining factorial cells. COCO scoring priority is historical parity, M1/M2/M3 primary, M6/M5/M4 primary, other dimensions at 256, other sizes at 32, remaining cells. Append and flush each CSV record as produced; preserve partial runs and exact stop reasons. Fixed high-dimensional computation is only compact numerical linear algebra.
+
+Expected: experiment source and tests, reproduction guide, metrics, historical parity, selection/validation and skips, primary groups, gate JSON, dimension and data-efficiency plots, environment/input checksums, execute/test logs, and report. No edits to historical experiments or releases. Stop after EXP015A.

@@ -1,0 +1,58 @@
+{
+  "status": "FAIL",
+  "primary": {
+    "delta": 0.0006666666666666666,
+    "ci95": [
+      -0.009333333333333334,
+      0.010666666666666665
+    ],
+    "per_seed": {
+      "60611": 0.008,
+      "60612": 0.002,
+      "60613": -0.008
+    }
+  },
+  "local_minus_global": {
+    "delta": -0.0016666666666666668,
+    "ci95": [
+      -0.011666666666666665,
+      0.008
+    ],
+    "per_seed": {
+      "60611": 0.006,
+      "60612": -0.003,
+      "60613": -0.008
+    }
+  },
+  "local_minus_deranged": {
+    "delta": 0.0031333333333333335,
+    "ci95": [
+      -0.0056008333333333335,
+      0.011899999999999999
+    ],
+    "per_seed": {
+      "60611": 0.009,
+      "60612": 0.003500000000000002,
+      "60613": -0.003099999999999999
+    }
+  },
+  "locality_attribution": false,
+  "means": {
+    "M4": 0.134,
+    "disabled": 0.134,
+    "local": 0.13466666666666666,
+    "global": 0.13633333333333333,
+    "deranged_mean": 0.13153333333333334
+  },
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 121031,
+  "gallery_images": 200,
+  "captions_per_image": 5,
+  "conditioning": "fixed reused gallery and fixed fits",
+  "parity": {
+    "status": "PASS",
+    "rows": 36,
+    "max_absolute_error": 0.0,
+    "tolerance": 1e-12
+  }
+}

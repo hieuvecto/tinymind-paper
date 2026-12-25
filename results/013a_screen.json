@@ -1,0 +1,44 @@
+{
+  "status": "FAIL",
+  "primary": {
+    "delta": 0.0016666666666666668,
+    "ci95": [
+      -0.011333333333333332,
+      0.014666666666666668
+    ],
+    "by_seed": {
+      "60611": 0.005,
+      "60612": -0.001,
+      "60613": 0.001
+    }
+  },
+  "aligned_minus_shuffled": {
+    "delta": 0.011333333333333334,
+    "ci95": [
+      -0.006,
+      0.029333333333333333
+    ],
+    "by_seed": {
+      "60611": 0.011,
+      "60612": 0.005,
+      "60613": 0.018
+    }
+  },
+  "attribution_supported": false,
+  "mean_r1": {
+    "M4": 0.134,
+    "without_Z": 0.134,
+    "collective": 0.13566666666666666,
+    "shuffled_Z": 0.12433333333333334
+  },
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 131031,
+  "cluster_count": 200,
+  "conditioning": "fixed reused COCO gallery and fixed Flickr8k seed fits",
+  "historical_parity": {
+    "rows": 36,
+    "max_absolute_error": 0.0,
+    "tolerance": 1e-12,
+    "status": "PASS"
+  }
+}

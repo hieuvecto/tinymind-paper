@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch": "2.8.0+cpu",
+    "torchvision": "0.23.0+cpu",
+    "transformers": "4.55.4",
+    "pillow": "13.0.0",
+    "tokenizers": "0.21.4"
+  },
+  "cpu": "model name\t: AMD EPYC 9V74 80-Core Processor"
+}

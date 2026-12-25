@@ -1,0 +1,14 @@
+{
+  "cache": "private in-memory float32",
+  "shape": [
+    800,
+    96,
+    7,
+    7
+  ],
+  "source_bytes": 15052800,
+  "gallery_bytes": 3763200,
+  "source_max_error": 0.0,
+  "gallery_max_error": 0.0,
+  "seconds": 20.065688075999788
+}

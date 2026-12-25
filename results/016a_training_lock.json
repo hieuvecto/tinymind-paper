@@ -1,0 +1,28 @@
+{
+  "alphas": {
+    "S": 1.0,
+    "C": 10.0
+  },
+  "target_fit_pairs": 0,
+  "source_images": 800,
+  "derangement_sha256": "eedb10e0e93d54e7ba95dba362c094ac9e5137b3f556d5ba3fac9a571952389b",
+  "derangement_fixed_points": 0,
+  "source_order_sha256": "f68c33e92bed7c708152c7a317e8cc80b500fac9b984efb4045464d219e70757",
+  "head_fingerprints": {
+    "S": [
+      "4f6fd774f2d7073648b17ff00d10e3ad327e86257bf73e80d021e4a93164c54f",
+      "a8f197d4862476c1b6dabaca0208e7c2be8deadf8dd6155f0d138c362be6026a",
+      "a15487bc40e55a1257203ce5193d04566dea8dfb5586b0456b5a8f1cc6049f74"
+    ],
+    "C": [
+      "4f6fd774f2d7073648b17ff00d10e3ad327e86257bf73e80d021e4a93164c54f",
+      "52bca472a59995175faae37d45474cf05844d661e1b7adf3129073ff1f17500b",
+      "0a4ae959acfe123b588c192dc2918d970140c9898cfbd3961f295a8839149b6a"
+    ],
+    "SHUFFLED": [
+      "4f6fd774f2d7073648b17ff00d10e3ad327e86257bf73e80d021e4a93164c54f",
+      "1e469d584c95cd53ea3b330383497cd528a882b66812a76d3ec02df4abf4169f",
+      "e024e58726b7bb872cfb81058ff19aa92077d53c649b914ad93e2e78ed2aa28d"
+    ]
+  }
+}

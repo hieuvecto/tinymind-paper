@@ -1,0 +1,93 @@
+{
+  "workers": {
+    "T": {
+      "cold_load_seconds": 4.327436355997634,
+      "deployment": {
+        "backbone_state_bytes": 88226304,
+        "head_bytes": 101632,
+        "preprocessing_metadata_bytes": 436
+      },
+      "deployment_bytes": 88328372,
+      "isolation": {},
+      "feature_width": 384,
+      "preprocessing": "{\n  \"crop_size\": {\n    \"height\": 224,\n    \"width\": 224\n  },\n  \"do_center_crop\": true,\n  \"do_convert_rgb\": true,\n  \"do_normalize\": true,\n  \"do_rescale\": true,\n  \"do_resize\": true,\n  \"image_mean\": [\n    0.485,\n    0.456,\n    0.406\n  ],\n  \"image_processor_type\": \"BitImageProcessor\",\n  \"image_std\": [\n    0.229,\n    0.224,\n    0.225\n  ],\n  \"resample\": 3,\n  \"rescale_factor\": 0.00392156862745098,\n  \"size\": {\n    \"shortest_edge\": 256\n  }\n}\n",
+      "peak_rss_kib": 710708,
+      "p50_seconds": 0.16701951749928412,
+      "p95_seconds": 0.19944145004865274
+    },
+    "Small": {
+      "cold_load_seconds": 1.8398554109990073,
+      "deployment": {
+        "backbone_state_bytes": 3756752,
+        "head_bytes": 152320,
+        "preprocessing_metadata_bytes": 170
+      },
+      "deployment_bytes": 3909242,
+      "isolation": {
+        "mount_namespace": "mnt:[4026532340]",
+        "denied_reads": {
+          "dinov2_weights": 2,
+          "source_dinov2_cache": 2,
+          "coco_dinov2_cache": 2,
+          "incremental_dinov2_cache": 2,
+          "teacher_gallery": 2
+        }
+      },
+      "feature_width": 576,
+      "preprocessing": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+      "peak_rss_kib": 297524,
+      "p50_seconds": 0.0100457570006256,
+      "p95_seconds": 0.012351457799195486
+    },
+    "Large": {
+      "cold_load_seconds": 1.8199478599999566,
+      "deployment": {
+        "backbone_state_bytes": 11985776,
+        "head_bytes": 253696,
+        "preprocessing_metadata_bytes": 170
+      },
+      "deployment_bytes": 12239642,
+      "isolation": {
+        "mount_namespace": "mnt:[4026532344]",
+        "denied_reads": {
+          "dinov2_weights": 2,
+          "source_dinov2_cache": 2,
+          "coco_dinov2_cache": 2,
+          "incremental_dinov2_cache": 2,
+          "teacher_gallery": 2
+        }
+      },
+      "feature_width": 960,
+      "preprocessing": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+      "peak_rss_kib": 321232,
+      "p50_seconds": 0.01837766250173445,
+      "p95_seconds": 0.022139627051001292
+    }
+  },
+  "benchmark_draw": 61601,
+  "balanced_order": [
+    [
+      "T",
+      "Small",
+      "Large"
+    ],
+    [
+      "Small",
+      "Large",
+      "T"
+    ],
+    [
+      "Large",
+      "T",
+      "Small"
+    ]
+  ],
+  "small_load_and_encode_seconds": 10.62208651200126,
+  "large_load_and_encode_seconds": 93.16923341000074,
+  "unique_additions_encoded_for_large": 4275,
+  "large_cache_bytes": 16416128,
+  "large_cache_sha256": "308c463f019833af3d69e37bd2ea5bd2871aafefad999d1a55784f196468992e",
+  "common_text_projection_bytes": 101376,
+  "incremental_teacher_encodes": 0,
+  "incremental_minilm_encodes": 0
+}

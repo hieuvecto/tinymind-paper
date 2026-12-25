@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14",
+  "versions": {
+    "torch": "2.8.0+cpu",
+    "transformers": "4.55.4",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pillow": "13.0.0",
+    "tokenizers": "0.21.4"
+  },
+  "cpu": "model name\t: AMD EPYC 9V74 80-Core Processor",
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

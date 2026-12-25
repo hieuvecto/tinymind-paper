@@ -1,0 +1,37 @@
+{
+  "dataset": "intro/flickr8k",
+  "revision": "c7a02cb487da0eca729e133194b0f842cb578c08",
+  "official_counts": {
+    "train": 6000,
+    "dev": 1000,
+    "test": 1000
+  },
+  "original_split_archive_sha256": "4992ddc8110e9aa49da5bf698522b0c8f11c448814a488584ee6bf040e5137e7",
+  "original_split_archive_release_asset_id": 11153236,
+  "published_repository_metadata_sha256": "c8afae6d5a66bfb2040f4bd9d6277b5fdad5ccc268621ff9b66168c06fb74085",
+  "selection_seed": 60601,
+  "split_checks": {
+    "train": {
+      "selected": 800,
+      "excluded_candidates": {},
+      "within_split_normalized_collision_keys": 3,
+      "within_split_normalized_collision_excess": 3
+    },
+    "dev": {
+      "selected": 100,
+      "excluded_candidates": {
+        "cross_split_caption": 1
+      },
+      "within_split_normalized_collision_keys": 0,
+      "within_split_normalized_collision_excess": 0
+    },
+    "test": {
+      "selected": 200,
+      "excluded_candidates": {
+        "cross_split_caption": 3
+      },
+      "within_split_normalized_collision_keys": 0,
+      "within_split_normalized_collision_excess": 0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.6.0",
+    "torch": "2.8.0+cpu"
+  },
+  "cpu": "AMD EPYC 9V74 80-Core Processor"
+}

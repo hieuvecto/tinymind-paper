@@ -1,0 +1,63 @@
+{
+  "selection_unique_images": 4952,
+  "historical_teacher_pairs": 800,
+  "shared_text_projection_bytes": 101376,
+  "mobilenet_encode_seconds": 46.36919458799821,
+  "incremental_teacher": {
+    "load_seconds": 0.053824575999897206,
+    "encode_seconds": 665.0468976500015
+  },
+  "direct_only_minilm": {
+    "load_seconds": 0.09625412599780248,
+    "encode_seconds": 29.08043192599871
+  },
+  "private_cache_arrays": {
+    "mobilenet": {
+      "bytes": 11409536,
+      "sha256": "592a39d9774c32851c07f401e11d9e49904008a66a3f9f08617e2e644727ac5d",
+      "shape": [
+        4952,
+        576
+      ]
+    },
+    "dinov2": {
+      "bytes": 7606400,
+      "sha256": "84f41169d28b51a67e357e9e83ec7a1b2ead3788876aff77439d7b1c2ec74409",
+      "shape": [
+        4952,
+        384
+      ]
+    },
+    "minilm": {
+      "bytes": 7606400,
+      "sha256": "01956bb8912832156c249a39c8709a910de582ab6d6949c83d5c0a964240868b",
+      "shape": [
+        4952,
+        384
+      ]
+    }
+  },
+  "isolated_image_inference": {
+    "cold_load_seconds": 2.1427353079998284,
+    "deployment": {
+      "backbone_state_bytes": 3756752,
+      "head_bytes": 152320,
+      "preprocessing_metadata_bytes": 170
+    },
+    "preprocessing": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+    "isolation": {
+      "mount_namespace": "mnt:[4026532326]",
+      "denied_reads": {
+        "dinov2_weights": 2,
+        "historical_teacher_cache": 2,
+        "incremental_teacher_cache": 2,
+        "teacher_gallery": 2
+      }
+    },
+    "timed_draw": 61601,
+    "peak_rss_kib": 297036,
+    "deployed_bytes": 3909242,
+    "p50_seconds": 0.010203734500464634,
+    "p95_seconds": 0.013547286998073104
+  }
+}

@@ -1,0 +1,2616 @@
+{
+  "baseline": "M2",
+  "primary_validation": [
+    {
+      "method": "M1",
+      "recall_at_1": 0.2721354166666667,
+      "mrr": 0.43656855388205823
+    },
+    {
+      "method": "M2",
+      "recall_at_1": 0.2799479166666667,
+      "mrr": 0.4487057768654659
+    }
+  ],
+  "cohort": "Flickr8k train only",
+  "cohort_scoring_order": "validation lock before loading COCO",
+  "pair_and_fold_fingerprints": [
+    {
+      "pairs": 256,
+      "seed": 60611,
+      "ordered_pairs_sha256": "40cd8e1f0d9d035da6ea943709309fced69d5c08a085cd5f1d686dd92edd8d75",
+      "folds": [
+        {
+          "fit_count": 170,
+          "validation_count": 86,
+          "fit_sha256": "7b5860c0cf9d2d58faf940e98e614bc92175dc6d97bf3fcb0b112953cd8860a0",
+          "validation_sha256": "7df4c610e1203eaa5722c435c7f67ccb447e07fce8465df323697be2ad68fb2b"
+        },
+        {
+          "fit_count": 171,
+          "validation_count": 85,
+          "fit_sha256": "fe9ab905ed0d4078a9f91908441690b9f94a82e8b676b08fbe826610738a42ae",
+          "validation_sha256": "f1e5e52cd2afa940c34c0894ac1b31fe49438af5c0bf0fc7645a97ffc282575b"
+        },
+        {
+          "fit_count": 171,
+          "validation_count": 85,
+          "fit_sha256": "3edd12429ce1ef469586913d09d7ddf3fb801f0754cbb5cb0a7a14801d7e4ac1",
+          "validation_sha256": "b6dfa5176658c54ae97bcfbf00a8fc16811772e0c9f60dab7a65b511672dcd0e"
+        }
+      ]
+    },
+    {
+      "pairs": 256,
+      "seed": 60612,
+      "ordered_pairs_sha256": "b1c635e241f436a35999ef700f3e4f91baa0115927a6016562df0cb3d93d58e2",
+      "folds": [
+        {
+          "fit_count": 170,
+          "validation_count": 86,
+          "fit_sha256": "7f5006772f782a5620888980caef1e6d1f48ad6131d5c886f0566353cde7bf0f",
+          "validation_sha256": "71a5cdc8cd40f123a5ebb3bb00a042de035ada68d4ec705c4f6ec9b12b60edda"
+        },
+        {
+          "fit_count": 171,
+          "validation_count": 85,
+          "fit_sha256": "e82a86795008918ecc97cf3484f58af04ed72d412e55a83c1eacd43e23d35c0a",
+          "validation_sha256": "71351898052a4493aaeb987679eb8e85b1c222cebe883d1a1c60e4fcfcca4435"
+        },
+        {
+          "fit_count": 171,
+          "validation_count": 85,
+          "fit_sha256": "6514cc18d7bda22a053e30446e6af1fb9c43ddf7158b8dc87f21b65bb541a4e9",
+          "validation_sha256": "e52cafc5377b9cc940da774bd3308e27390a01b3a82cfc1e7ba01259229003de"
+        }
+      ]
+    },
+    {
+      "pairs": 256,
+      "seed": 60613,
+      "ordered_pairs_sha256": "f621fa33d3188f738f1b47e95b80fc73d6f6cabe9224bcddd18163843e199ad1",
+      "folds": [
+        {
+          "fit_count": 170,
+          "validation_count": 86,
+          "fit_sha256": "d12a0e7ee2bf43e1d7f15744cf012921d673c7ef18bedd166ecd07f6eee783b2",
+          "validation_sha256": "ef3c6e365f81f2849d13719ac7e5422ee6578ffa0936e864954319d88fdb52a8"
+        },
+        {
+          "fit_count": 171,
+          "validation_count": 85,
+          "fit_sha256": "aea43f36310a98d9d235e0d82f6e1d70a544b2f77c6124cb1d0cf3a470deb572",
+          "validation_sha256": "b2260fc864dcc2a5b2f1993b6b01e7a5a2f672b871dd225d5d237c5fb329ba40"
+        },
+        {
+          "fit_count": 171,
+          "validation_count": 85,
+          "fit_sha256": "44e0e5efa7cd07ebc201dfa61bd2ca9773582173c8ed74010820ba9babafcf51",
+          "validation_sha256": "63326bd18d12d0f7e477b128a9a57375d76570df4046a69f329f6b0405cbaf91"
+        }
+      ]
+    },
+    {
+      "pairs": 64,
+      "seed": 60611,
+      "ordered_pairs_sha256": "da17e7bdbb33d5b9b911251236b2199616f5d6d9516c77df2e6fe577dd5f4bbf",
+      "folds": [
+        {
+          "fit_count": 42,
+          "validation_count": 22,
+          "fit_sha256": "28087e856ccb17a14e2e66b152d0744392af50aabe522cf5e0cee839831cb7ae",
+          "validation_sha256": "2b06ba426ccdb45590a81615cc557593f13799266e454d3c1a4a844c16630a77"
+        },
+        {
+          "fit_count": 43,
+          "validation_count": 21,
+          "fit_sha256": "ed67262cd6b4abcb3ba5ebde99e2492925bcdb803b675d3920435f6fce7b189b",
+          "validation_sha256": "7eed005cb6af7a6a243256374a5471eb1d442fa04506901ea9475f10cdc9d7a4"
+        },
+        {
+          "fit_count": 43,
+          "validation_count": 21,
+          "fit_sha256": "6362db11b37ea096fdd1945260e0b5de7494560d78a7e5ec2e1138890824fe4a",
+          "validation_sha256": "6b214d1f077e4625be573ba7d574b2ce09cf49bbf16a23bbe3b095b006be7daf"
+        }
+      ]
+    },
+    {
+      "pairs": 64,
+      "seed": 60612,
+      "ordered_pairs_sha256": "b3f3e700b24af3a12cbb99638e3dcc0614ae00aacb747d374ff1a5a1f3b859ca",
+      "folds": [
+        {
+          "fit_count": 42,
+          "validation_count": 22,
+          "fit_sha256": "185b6e5132108f227ef069e00913ba1a18cec66d60503b3d8a04243d748377dd",
+          "validation_sha256": "b5b820e63beadd2382bbb9ba7218d2ded41b3c1b885978a7e42ba81fca096fdc"
+        },
+        {
+          "fit_count": 43,
+          "validation_count": 21,
+          "fit_sha256": "ebdd573c09662fb8ef4b792f9a13a8d807cf3d23938c9d0129b41c515158002f",
+          "validation_sha256": "6587b9092e453d4c136112663d4cc43a5edd93239a796399b7347de5f2a5385d"
+        },
+        {
+          "fit_count": 43,
+          "validation_count": 21,
+          "fit_sha256": "645e111b28e6af96f131c4969b5651ddc763150f039ce42e9c5b6f83c1cf5f22",
+          "validation_sha256": "db6c0a5f685cc106dd863a857880bbda8bdd3584df642cb7b380ed248536ac0e"
+        }
+      ]
+    },
+    {
+      "pairs": 64,
+      "seed": 60613,
+      "ordered_pairs_sha256": "1b84ccd134c98f0b528cef266deb92cc54ca66d43c0c5b3e40ae13b0c9362886",
+      "folds": [
+        {
+          "fit_count": 42,
+          "validation_count": 22,
+          "fit_sha256": "acbcada21e289678fc9e43e14a85c1ecd6abf16911028f4344b9aa2b90c9f79c",
+          "validation_sha256": "672d5ab2c2d1070c7102bf059fc178ee849e6cf1d90591532df35e1c316a8f1b"
+        },
+        {
+          "fit_count": 43,
+          "validation_count": 21,
+          "fit_sha256": "0cfd430c4ff6ce4d4654a58d9bd6b8d58f72e7b98345354bef5599575fa12295",
+          "validation_sha256": "7ddcbef37a4679a06416e03683fc6ec391574a72872be2c4dd5286f776ad9e8b"
+        },
+        {
+          "fit_count": 43,
+          "validation_count": 21,
+          "fit_sha256": "48b3573517c84e05dc64deba12c531e9d007dc1e48b5c7384084fd084b74daee",
+          "validation_sha256": "56434e3c9496c1e69bd22f0db4c423386bd071917c79e5259afd06a5f986c465"
+        }
+      ]
+    },
+    {
+      "pairs": 128,
+      "seed": 60611,
+      "ordered_pairs_sha256": "78dbf209ed1042098018421c6838ebb7e48d503941da2efb9b96472d89422c3f",
+      "folds": [
+        {
+          "fit_count": 85,
+          "validation_count": 43,
+          "fit_sha256": "4e1def834c917fdcf152a4c979d5f5ebb446efac5d230465f1166ec33591497c",
+          "validation_sha256": "6362db11b37ea096fdd1945260e0b5de7494560d78a7e5ec2e1138890824fe4a"
+        },
+        {
+          "fit_count": 85,
+          "validation_count": 43,
+          "fit_sha256": "ef1c80d02424703e482909778b9d5296749a886aef8b02e1095b20696dc785c0",
+          "validation_sha256": "c78829eb7e372f4656826ebfb047b44b961cce5e7b7eb0ebf4de55200f208e74"
+        },
+        {
+          "fit_count": 86,
+          "validation_count": 42,
+          "fit_sha256": "7df4c610e1203eaa5722c435c7f67ccb447e07fce8465df323697be2ad68fb2b",
+          "validation_sha256": "1f6417e1e99f8c8e814053b581f2829ca5b0b39723c5bf1d25e8824672ddca10"
+        }
+      ]
+    },
+    {
+      "pairs": 128,
+      "seed": 60612,
+      "ordered_pairs_sha256": "5595ed55819b3818a6006be804c0b4d8fdeb07ccb478b5e680d7c14c2dc2ae6f",
+      "folds": [
+        {
+          "fit_count": 85,
+          "validation_count": 43,
+          "fit_sha256": "044c55ebd822ff903d729c4744a092a2400fefd57b1cef1d806fbe2a48ec685d",
+          "validation_sha256": "645e111b28e6af96f131c4969b5651ddc763150f039ce42e9c5b6f83c1cf5f22"
+        },
+        {
+          "fit_count": 85,
+          "validation_count": 43,
+          "fit_sha256": "8280ba16e936d366de7a3432ddf50bfcd52eb2a0cb2b5af28f8dd0c6b5c0a2d8",
+          "validation_sha256": "df69baaf2ebfe09fe1302d0b9b6fa7fd0f48026634a51e4042833742395770d3"
+        },
+        {
+          "fit_count": 86,
+          "validation_count": 42,
+          "fit_sha256": "71a5cdc8cd40f123a5ebb3bb00a042de035ada68d4ec705c4f6ec9b12b60edda",
+          "validation_sha256": "42d9665ad365aa31ae1cd2a937366aca5f552c661d5afce4d4346a14b20ef4fd"
+        }
+      ]
+    },
+    {
+      "pairs": 128,
+      "seed": 60613,
+      "ordered_pairs_sha256": "c6263b7306f2433e7ac96ea6beeb6f5fe79663b81e0ec55f8c730aa72609efff",
+      "folds": [
+        {
+          "fit_count": 85,
+          "validation_count": 43,
+          "fit_sha256": "6f84879cc8c2851e31a9b19f40c4db1d869322035884ae80542f34bc846470d2",
+          "validation_sha256": "48b3573517c84e05dc64deba12c531e9d007dc1e48b5c7384084fd084b74daee"
+        },
+        {
+          "fit_count": 85,
+          "validation_count": 43,
+          "fit_sha256": "7096cbc607805a7f23678ebabb5fc03fe3f946d5a3d0075f7c595ea35c193cbf",
+          "validation_sha256": "e5cd348a4197fb0b82d2e54eef6397c56e749a7ac7ea09e4582e85fc3766e758"
+        },
+        {
+          "fit_count": 86,
+          "validation_count": 42,
+          "fit_sha256": "ef3c6e365f81f2849d13719ac7e5422ee6578ffa0936e864954319d88fdb52a8",
+          "validation_sha256": "fb7e5869a3870f6f18c575e392f1403b0078858e60b50533675865867f8b6bcb"
+        }
+      ]
+    },
+    {
+      "pairs": 800,
+      "seed": 60611,
+      "ordered_pairs_sha256": "f68c33e92bed7c708152c7a317e8cc80b500fac9b984efb4045464d219e70757",
+      "folds": [
+        {
+          "fit_count": 533,
+          "validation_count": 267,
+          "fit_sha256": "ba4dbca66f9cae052b76e603372e6873521564d0d7431ab7ffdc5be832651622",
+          "validation_sha256": "f030d5400a1926aaecef2859b5fde6de846fa42e66bc25199e92993108fba25d"
+        },
+        {
+          "fit_count": 533,
+          "validation_count": 267,
+          "fit_sha256": "f179900c2da21cbd9d2d3e97c34a8fb9ffa668c9367995b542861f5330198780",
+          "validation_sha256": "fac0506dea30b8d8d3340b0b08a5ffcc601721dd0c2f29a2a86ad11ffe4d0296"
+        },
+        {
+          "fit_count": 534,
+          "validation_count": 266,
+          "fit_sha256": "9a2f4b049de125a7e40f66b9be5977462b0a7544b0d394c00a0f321131ff3e0d",
+          "validation_sha256": "f04ff305c51d2daf80f9a198c87416b3aa24e3c90410d129663c211f8b6f4eff"
+        }
+      ]
+    },
+    {
+      "pairs": 800,
+      "seed": 60612,
+      "ordered_pairs_sha256": "bdd5d5c707ddcf45b9249e8ddf1280b49e3c75c1b5c2a44c50386d1949db5041",
+      "folds": [
+        {
+          "fit_count": 533,
+          "validation_count": 267,
+          "fit_sha256": "3dc29ee5f8f161eab259bb09c56ef03e104624b37aa67106af9bf59398496c89",
+          "validation_sha256": "b65319caa646e200e3c208abbe00a3c9b5b22b0fd1919d4c675c7969747d7d3f"
+        },
+        {
+          "fit_count": 533,
+          "validation_count": 267,
+          "fit_sha256": "ab47b9980478e6687e9c1654c02ddbd88395c43b80db8280b56dc05eac537cdf",
+          "validation_sha256": "00598b9271f59e410869743226648fdd5955142fc12bb133dd29967a7214e6f3"
+        },
+        {
+          "fit_count": 534,
+          "validation_count": 266,
+          "fit_sha256": "3608de60aeee83b37c98c72eaf2d5856d88509d6772b8598c7177ac16d721c66",
+          "validation_sha256": "24fbf64b252c232e44fd85d8a17fede98f5457c2b92c1f189a2c8bebbe8a14ec"
+        }
+      ]
+    },
+    {
+      "pairs": 800,
+      "seed": 60613,
+      "ordered_pairs_sha256": "8950cfae00bb9341199e717e437e6333368d55db4fb3320b6e7bfe64f77ea4ce",
+      "folds": [
+        {
+          "fit_count": 533,
+          "validation_count": 267,
+          "fit_sha256": "a030544af416a71d9e71ffe4c527d9cea33e0a9bb6942639a64cb72f6ff0d9d0",
+          "validation_sha256": "8d81c3ed04357761183e2d391241c23c606752cf5abc556a3b50fb665839a6d2"
+        },
+        {
+          "fit_count": 533,
+          "validation_count": 267,
+          "fit_sha256": "042416ff6a0826c847de35f3a8c94405ace353cfeaebda18e098df8f5f2d46d4",
+          "validation_sha256": "54436478d73958289fc1b327a35c20baf6389c0361fc0b2464098eab368705a6"
+        },
+        {
+          "fit_count": 534,
+          "validation_count": 266,
+          "fit_sha256": "7c55fdea5bbe74e382676d163d27a804ba3158218f459fc79c2dba6e155ca606",
+          "validation_sha256": "75a863da2975f2273f269d8e7c68797ced4a04037fcc399b4aeec46ad555379b"
+        }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.2,
+      "mrr": 0.402902695939896
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.228125,
+      "mrr": 0.4382687287530798
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.296875,
+      "mrr": 0.4942376455244106
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.309375,
+      "mrr": 0.508108433641522
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.08125,
+      "mrr": 0.2132438284996092
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.265625,
+      "mrr": 0.4667475817714065
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 10.0,
+      "recall_at_1": 0.296875,
+      "mrr": 0.4948930379261264
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.284375,
+      "mrr": 0.47542199329738055
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.315625,
+      "mrr": 0.5102717043985429
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.046875,
+      "mrr": 0.20099669744600082
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.296875,
+      "mrr": 0.4948593838088084
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.315625,
+      "mrr": 0.49593449793079747
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.278125,
+      "mrr": 0.4529966782443566
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.290625,
+      "mrr": 0.48594507922632946
+    },
+    {
+      "seed": 60611,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.103125,
+      "mrr": 0.26991813318958724
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.171875,
+      "mrr": 0.34798854117401207
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.16875,
+      "mrr": 0.357285692352953
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.3,
+      "mrr": 0.4804319448874895
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.2765625,
+      "mrr": 0.4627663525816244
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 0.01,
+      "recall_at_1": 0.04375,
+      "mrr": 0.13759427020368536
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.265625,
+      "mrr": 0.42826126543543425
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.2859375,
+      "mrr": 0.45728232013170445
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 0.1,
+      "recall_at_1": 0.3203125,
+      "mrr": 0.4947730433818863
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.325,
+      "mrr": 0.5136405886744237
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.05625,
+      "mrr": 0.1653221954348412
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.3078125,
+      "mrr": 0.4914692901727215
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.3359375,
+      "mrr": 0.513789732422878
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.3375,
+      "mrr": 0.5023765182535843
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3734375,
+      "mrr": 0.5536624841840876
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.1015625,
+      "mrr": 0.2237201792535794
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.371875,
+      "mrr": 0.5423346789823104
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.359375,
+      "mrr": 0.5437014227218941
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2609375,
+      "mrr": 0.4154675047970743
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3609375,
+      "mrr": 0.5398915474254239
+    },
+    {
+      "seed": 60611,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.1359375,
+      "mrr": 0.29989677047845004
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.1296875,
+      "mrr": 0.27836135964369113
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.13984375,
+      "mrr": 0.2894952496831563
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.21484375,
+      "mrr": 0.37742907967556943
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.2390625,
+      "mrr": 0.39650124564519384
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.0265625,
+      "mrr": 0.08828333312792554
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.1953125,
+      "mrr": 0.35889466074743454
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.20390625,
+      "mrr": 0.3671638144686962
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2890625,
+      "mrr": 0.450919399075209
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.32890625,
+      "mrr": 0.4932298143462825
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.0375,
+      "mrr": 0.11527652401044372
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.29453125,
+      "mrr": 0.4533671465224538
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.29296875,
+      "mrr": 0.45336389369263796
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.32109375,
+      "mrr": 0.46646765695939046
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.36796875,
+      "mrr": 0.5232400025322409
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.0703125,
+      "mrr": 0.16756467095906066
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.3484375,
+      "mrr": 0.49987255659577484
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.3546875,
+      "mrr": 0.5057062493134639
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2921875,
+      "mrr": 0.43346533061616055
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.38203125,
+      "mrr": 0.5324091851796833
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.14453125,
+      "mrr": 0.2682393127806093
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.34296875,
+      "mrr": 0.5050591490805395
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.3546875,
+      "mrr": 0.5087839542184982
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.225,
+      "mrr": 0.3518284089098232
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3390625,
+      "mrr": 0.5033823117604328
+    },
+    {
+      "seed": 60611,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.225,
+      "mrr": 0.37261420302946374
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.04875,
+      "mrr": 0.1408561793084374
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.06925,
+      "mrr": 0.16949022897063032
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.1525,
+      "mrr": 0.28531138041543286
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.154,
+      "mrr": 0.28799368468598546
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 0.1,
+      "recall_at_1": 0.0075,
+      "mrr": 0.035657995553361486
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.111,
+      "mrr": 0.238963621626575
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.11025,
+      "mrr": 0.24468693531370259
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.25975,
+      "mrr": 0.4065152514982614
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.25225,
+      "mrr": 0.406916087817578
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.022,
+      "mrr": 0.06633778930494057
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.20675,
+      "mrr": 0.3478152693907997
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.19875,
+      "mrr": 0.34275681755155896
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2765,
+      "mrr": 0.422346004105477
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.313,
+      "mrr": 0.4591430351765407
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.039,
+      "mrr": 0.11099161155262051
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.2665,
+      "mrr": 0.41352730774565166
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.24375,
+      "mrr": 0.3931073066883097
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.27575,
+      "mrr": 0.40984248394706846
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3195,
+      "mrr": 0.46866395684151063
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.09625,
+      "mrr": 0.19980060732098387
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.27375,
+      "mrr": 0.4255633162394753
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.258,
+      "mrr": 0.40801392976793843
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2295,
+      "mrr": 0.36034476858971193
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.30775,
+      "mrr": 0.45762169627699406
+    },
+    {
+      "seed": 60611,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.17225,
+      "mrr": 0.302150454790352
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.303125,
+      "mrr": 0.48424109839732454
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 10.0,
+      "recall_at_1": 0.3125,
+      "mrr": 0.49034113022394293
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.34375,
+      "mrr": 0.5269007680459163
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.353125,
+      "mrr": 0.5364499814770716
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.090625,
+      "mrr": 0.21904292778676
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.38125,
+      "mrr": 0.5528649526535558
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.3875,
+      "mrr": 0.5640110360619989
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.346875,
+      "mrr": 0.5374082235354731
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.421875,
+      "mrr": 0.5958438219766347
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.10625,
+      "mrr": 0.24425245528948597
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.38125,
+      "mrr": 0.578152362343539
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.440625,
+      "mrr": 0.6114280594652597
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.36875,
+      "mrr": 0.5488620038077036
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.421875,
+      "mrr": 0.6048307362410983
+    },
+    {
+      "seed": 60612,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.159375,
+      "mrr": 0.3197245669868059
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.1640625,
+      "mrr": 0.34634593076765
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.1890625,
+      "mrr": 0.3793260745394046
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 0.01,
+      "recall_at_1": 0.3125,
+      "mrr": 0.49210447456937095
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3046875,
+      "mrr": 0.4919191459062052
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 0.1,
+      "recall_at_1": 0.0296875,
+      "mrr": 0.11967557984516394
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.2640625,
+      "mrr": 0.4460555774935976
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.2796875,
+      "mrr": 0.4708037071530943
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.340625,
+      "mrr": 0.5228115841475096
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.375,
+      "mrr": 0.5575904762455918
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.0546875,
+      "mrr": 0.16216986441443665
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.334375,
+      "mrr": 0.5220445668225413
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.3453125,
+      "mrr": 0.5234593748583851
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.3515625,
+      "mrr": 0.5169190988927304
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3953125,
+      "mrr": 0.5791703431136502
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.0875,
+      "mrr": 0.2133184533313024
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.3875,
+      "mrr": 0.567576929401675
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.3734375,
+      "mrr": 0.5570432309346126
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.3046875,
+      "mrr": 0.46264087415665933
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3953125,
+      "mrr": 0.573678167693594
+    },
+    {
+      "seed": 60612,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.1390625,
+      "mrr": 0.2985028829617363
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.11015625,
+      "mrr": 0.2572791957795499
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.10546875,
+      "mrr": 0.2660488982366966
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.21640625,
+      "mrr": 0.3841214503056187
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.21640625,
+      "mrr": 0.3908012735910373
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 0.1,
+      "recall_at_1": 0.02109375,
+      "mrr": 0.0825578267276665
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.1859375,
+      "mrr": 0.3530172949375553
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.21015625,
+      "mrr": 0.3789698089716099
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2953125,
+      "mrr": 0.4649871354954387
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.33359375,
+      "mrr": 0.4949422986591932
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.03828125,
+      "mrr": 0.12579971238902948
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.265625,
+      "mrr": 0.4380964544584723
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.271875,
+      "mrr": 0.4508971072140698
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.31640625,
+      "mrr": 0.47855331268280865
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.35625,
+      "mrr": 0.5233099963725496
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 0.1,
+      "recall_at_1": 0.07265625,
+      "mrr": 0.170024466091529
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.31171875,
+      "mrr": 0.48553738109777633
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.2921875,
+      "mrr": 0.47479694617878065
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.25703125,
+      "mrr": 0.41032447805658123
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.33671875,
+      "mrr": 0.511999682242735
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.14140625,
+      "mrr": 0.27644140139972284
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.328125,
+      "mrr": 0.49830666798240764
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.309375,
+      "mrr": 0.48521251406688937
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.19296875,
+      "mrr": 0.3371503354018596
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.32265625,
+      "mrr": 0.4981544817621799
+    },
+    {
+      "seed": 60612,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.22265625,
+      "mrr": 0.37270039954689044
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.05325,
+      "mrr": 0.14641249545975862
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.06325,
+      "mrr": 0.1648152408728686
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.14975,
+      "mrr": 0.28479956182873617
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.136,
+      "mrr": 0.2789347362710193
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.0095,
+      "mrr": 0.04036981884536711
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.1095,
+      "mrr": 0.2332502555805075
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.1225,
+      "mrr": 0.2516851721616241
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.241,
+      "mrr": 0.3928383254476449
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.246,
+      "mrr": 0.40119125130354993
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.016,
+      "mrr": 0.05773992349325003
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.20725,
+      "mrr": 0.3500826201040063
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.19725,
+      "mrr": 0.3433650205965222
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.28075,
+      "mrr": 0.42305641343277844
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.30675,
+      "mrr": 0.45454286040344744
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.0355,
+      "mrr": 0.10613379542356313
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.25825,
+      "mrr": 0.4064147424503509
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.2395,
+      "mrr": 0.3901095476799187
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.25825,
+      "mrr": 0.4028272826654859
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3215,
+      "mrr": 0.46869615422531047
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.08925,
+      "mrr": 0.19350037275602391
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.28525,
+      "mrr": 0.4292749562046488
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.25475,
+      "mrr": 0.4047018682637047
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.22375,
+      "mrr": 0.3568925602258779
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.31125,
+      "mrr": 0.456775457628048
+    },
+    {
+      "seed": 60612,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.155,
+      "mrr": 0.2832686716022632
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.209375,
+      "mrr": 0.40746003096598127
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.221875,
+      "mrr": 0.4125699034099287
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2875,
+      "mrr": 0.4803934879968891
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.30625,
+      "mrr": 0.49437610566516854
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.0625,
+      "mrr": 0.19671127940042413
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.271875,
+      "mrr": 0.4634998031482408
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.26875,
+      "mrr": 0.46047934059834217
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.3125,
+      "mrr": 0.48783912637446425
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.33125,
+      "mrr": 0.5132661349067601
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 0.01,
+      "recall_at_1": 0.09375,
+      "mrr": 0.23560587432164928
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.365625,
+      "mrr": 0.5329025615256995
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.35625,
+      "mrr": 0.5303577799184179
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.33125,
+      "mrr": 0.49925671760085494
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.359375,
+      "mrr": 0.5370218144804545
+    },
+    {
+      "seed": 60613,
+      "pairs": 64,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.103125,
+      "mrr": 0.2760539650085896
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.203125,
+      "mrr": 0.37927907716153275
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.1765625,
+      "mrr": 0.3651694718373036
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2296875,
+      "mrr": 0.41430470879130876
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.2671875,
+      "mrr": 0.45346366903680424
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.03125,
+      "mrr": 0.11207526238038804
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.23125,
+      "mrr": 0.40819181108089264
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.2609375,
+      "mrr": 0.4274600727196692
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.3390625,
+      "mrr": 0.5035258524295292
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.33125,
+      "mrr": 0.5098867781859359
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.05,
+      "mrr": 0.15138855337534035
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.296875,
+      "mrr": 0.4867314059863778
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.321875,
+      "mrr": 0.5032244131329453
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.309375,
+      "mrr": 0.47681636508072395
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3765625,
+      "mrr": 0.5451833493555716
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 0.1,
+      "recall_at_1": 0.084375,
+      "mrr": 0.1838213400562768
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.35,
+      "mrr": 0.5198285266718322
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.3515625,
+      "mrr": 0.5281219228771177
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2625,
+      "mrr": 0.42318261234951854
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3671875,
+      "mrr": 0.5361437820523468
+    },
+    {
+      "seed": 60613,
+      "pairs": 128,
+      "dimension": 64,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.1453125,
+      "mrr": 0.29579870023761823
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.0875,
+      "mrr": 0.22582582278618704
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.11640625,
+      "mrr": 0.2725978581624191
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.2125,
+      "mrr": 0.3879975743928467
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.2171875,
+      "mrr": 0.37891724007055994
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.02265625,
+      "mrr": 0.08482420892417097
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.1890625,
+      "mrr": 0.35103476022979097
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.2109375,
+      "mrr": 0.37689182941345517
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.31015625,
+      "mrr": 0.47515888491346914
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.315625,
+      "mrr": 0.4869123598647618
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.02578125,
+      "mrr": 0.1004881475045176
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.25625,
+      "mrr": 0.4182420606652486
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.275,
+      "mrr": 0.44185632968968996
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.29140625,
+      "mrr": 0.44316365897700266
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.33515625,
+      "mrr": 0.501219812805006
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.06328125,
+      "mrr": 0.15598122577529455
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.2921875,
+      "mrr": 0.4563835347704749
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.29296875,
+      "mrr": 0.46337608147642656
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.24140625,
+      "mrr": 0.38439448130627535
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.346875,
+      "mrr": 0.5024706077309293
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 64,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.10703125,
+      "mrr": 0.23834902812025885
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.309375,
+      "mrr": 0.4685283778911984
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.30390625,
+      "mrr": 0.4705624915831089
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.16875,
+      "mrr": 0.2912149531315785
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.3015625,
+      "mrr": 0.4676671002532089
+    },
+    {
+      "seed": 60613,
+      "pairs": 256,
+      "dimension": 128,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.18203125,
+      "mrr": 0.3479758073066225
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.0575,
+      "mrr": 0.1474080957094933
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M2",
+      "regularization": 0.1,
+      "recall_at_1": 0.07075,
+      "mrr": 0.17035940427659374
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.14325,
+      "mrr": 0.27510413010641954
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.1545,
+      "mrr": 0.2878339080757983
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 8,
+      "method": "M5",
+      "regularization": 10.0,
+      "recall_at_1": 0.00825,
+      "mrr": 0.03988594449714438
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.1145,
+      "mrr": 0.24213103061769406
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.126,
+      "mrr": 0.2542752312594293
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.24475,
+      "mrr": 0.39207490523715
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.25525,
+      "mrr": 0.40270796996404135
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 16,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.0185,
+      "mrr": 0.06032449031444442
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.203,
+      "mrr": 0.3434407815966574
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.2025,
+      "mrr": 0.3417157402842492
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.28675,
+      "mrr": 0.42737442232754985
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.306,
+      "mrr": 0.45561176734346714
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 32,
+      "method": "M5",
+      "regularization": 0.01,
+      "recall_at_1": 0.045,
+      "mrr": 0.1096911654320299
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.26175,
+      "mrr": 0.40799176827644357
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M2",
+      "regularization": 0.01,
+      "recall_at_1": 0.24525,
+      "mrr": 0.3898293657172404
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.266,
+      "mrr": 0.4068511917534857
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.32275,
+      "mrr": 0.46910175513549607
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 64,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.08875,
+      "mrr": 0.19150222122208038
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M1",
+      "regularization": null,
+      "recall_at_1": 0.29,
+      "mrr": 0.4314309254807272
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M2",
+      "regularization": 1.0,
+      "recall_at_1": 0.25275,
+      "mrr": 0.40163995598784913
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M3",
+      "regularization": 1.0,
+      "recall_at_1": 0.231,
+      "mrr": 0.3619124535071795
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M4",
+      "regularization": null,
+      "recall_at_1": 0.31225,
+      "mrr": 0.45776427570231387
+    },
+    {
+      "seed": 60613,
+      "pairs": 800,
+      "dimension": 128,
+      "method": "M5",
+      "regularization": 1.0,
+      "recall_at_1": 0.1655,
+      "mrr": 0.2974341897547818
+    }
+  ]
+}

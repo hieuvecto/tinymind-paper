@@ -1,0 +1,74 @@
+[
+  {
+    "seed": 61601,
+    "pairs": 1600,
+    "kept_original": 800,
+    "permuted": 800,
+    "fixed_points": 0,
+    "permutation_sha256": "3a0f21af96a2d961671f0409b540fcb499f616548b057417e86831df55011c7a"
+  },
+  {
+    "seed": 61602,
+    "pairs": 1600,
+    "kept_original": 800,
+    "permuted": 800,
+    "fixed_points": 0,
+    "permutation_sha256": "70302a080871cb507bdf1af3283bb151085786ee08cc37815c8cdb0d16506e50"
+  },
+  {
+    "seed": 61603,
+    "pairs": 1600,
+    "kept_original": 800,
+    "permuted": 800,
+    "fixed_points": 0,
+    "permutation_sha256": "feed639e282efcab399d43a78523d7ffead408d62f833917e47aa701a24f74cf"
+  },
+  {
+    "seed": 61601,
+    "pairs": 3200,
+    "kept_original": 800,
+    "permuted": 2400,
+    "fixed_points": 0,
+    "permutation_sha256": "a068566a21d3683bf2c3a64d2fe1a6f40333e2663d8f1685fe79e51d6fed31fa"
+  },
+  {
+    "seed": 61602,
+    "pairs": 3200,
+    "kept_original": 800,
+    "permuted": 2400,
+    "fixed_points": 0,
+    "permutation_sha256": "6591fb7e26fdca85d52ca1b2d6614818929d4091b0979ac9bf4467fb64b5a72f"
+  },
+  {
+    "seed": 61603,
+    "pairs": 3200,
+    "kept_original": 800,
+    "permuted": 2400,
+    "fixed_points": 0,
+    "permutation_sha256": "a2775ed01796b26ad642b56748474925508e0a4786fe312251561c7c4da1da51"
+  },
+  {
+    "seed": 61601,
+    "pairs": 4800,
+    "kept_original": 800,
+    "permuted": 4000,
+    "fixed_points": 0,
+    "permutation_sha256": "0c219d30c1c24597bc882f08a83338ba960e9c4b8d006aa24b232c13f4adf58a"
+  },
+  {
+    "seed": 61602,
+    "pairs": 4800,
+    "kept_original": 800,
+    "permuted": 4000,
+    "fixed_points": 0,
+    "permutation_sha256": "abc9368afc85b80092d188299714bbe1dfb51ea4b739baf03c1ee9751c4ce507"
+  },
+  {
+    "seed": 61603,
+    "pairs": 4800,
+    "kept_original": 800,
+    "permuted": 4000,
+    "fixed_points": 0,
+    "permutation_sha256": "3faab811d22b09d05405096bb1a39f2d0e0535419ddbc299f1e5610eec9034cb"
+  }
+]

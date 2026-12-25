@@ -1,0 +1,98 @@
+[
+  {
+    "ranking_sha256": "6113bdd7f0989f0b45ec5409568e12b2213b09ba3f0277c5b554b1ca95a5f2e2",
+    "arm": 100,
+    "draw": 61601,
+    "errors": {
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.0,
+      "recall_at_10": 0.0,
+      "mrr": 0.0,
+      "map": 0.0,
+      "median_rank": 0.0
+    },
+    "training_match": true,
+    "rank_match": true,
+    "count_matches": 1000
+  },
+  {
+    "ranking_sha256": "b0cad5b10821f5ca40cfb839817eb6ca9140923228621b01b6610f7735f7ac8a",
+    "arm": 100,
+    "draw": 61602,
+    "errors": {
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.0,
+      "recall_at_10": 0.0,
+      "mrr": 0.0,
+      "map": 0.0,
+      "median_rank": 0.0
+    },
+    "training_match": true,
+    "rank_match": true,
+    "count_matches": 1000
+  },
+  {
+    "ranking_sha256": "7ccabe3475560126822425169b0db64a531da7386ffde06ad8c4cd11ac13980b",
+    "arm": 100,
+    "draw": 61603,
+    "errors": {
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.0,
+      "recall_at_10": 0.0,
+      "mrr": 0.0,
+      "map": 0.0,
+      "median_rank": 0.0
+    },
+    "training_match": true,
+    "rank_match": true,
+    "count_matches": 1000
+  },
+  {
+    "ranking_sha256": "31e1f7530cdf16046cf72636c01579a4c1aec3000497c409292f10683f9e2b79",
+    "arm": 75,
+    "draw": 61601,
+    "errors": {
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.0,
+      "recall_at_10": 0.0,
+      "mrr": 0.0,
+      "map": 0.0,
+      "median_rank": 0.0
+    },
+    "training_match": true,
+    "rank_match": true,
+    "count_matches": 1000
+  },
+  {
+    "ranking_sha256": "e10c70adf4e85b51d7954e6838599dbfd2d0b0dd05561a6ef4d26ff4ec502892",
+    "arm": 75,
+    "draw": 61602,
+    "errors": {
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.0,
+      "recall_at_10": 0.0,
+      "mrr": 0.0,
+      "map": 0.0,
+      "median_rank": 0.0
+    },
+    "training_match": true,
+    "rank_match": true,
+    "count_matches": 1000
+  },
+  {
+    "ranking_sha256": "5b3e38fabb2b111915136e10d5fed0a842561cda402397cdadfdbd6e87358342",
+    "arm": 75,
+    "draw": 61603,
+    "errors": {
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.0,
+      "recall_at_10": 0.0,
+      "mrr": 0.0,
+      "map": 0.0,
+      "median_rank": 0.0
+    },
+    "training_match": true,
+    "rank_match": true,
+    "count_matches": 1000
+  }
+]

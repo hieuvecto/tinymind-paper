@@ -1,0 +1,340 @@
+[
+  {
+    "control": "full_set_order",
+    "method": "M4",
+    "pairs": 800,
+    "seed": 60612,
+    "max_abs_score_delta": 2.0095036745715333e-14,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "full_set_order",
+    "method": "M4",
+    "pairs": 800,
+    "seed": 60613,
+    "max_abs_score_delta": 3.7636560534792807e-14,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "without_Z_vs_M4",
+    "pairs": 256,
+    "seed": 60611,
+    "max_abs_score_delta": 1.8207657603852567e-14,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "without_Z_vs_M4",
+    "pairs": 256,
+    "seed": 60612,
+    "max_abs_score_delta": 4.218847493575595e-15,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "without_Z_vs_M4",
+    "pairs": 256,
+    "seed": 60613,
+    "max_abs_score_delta": 8.81239525796218e-15,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "without_Z_vs_M4",
+    "pairs": 800,
+    "seed": 60611,
+    "max_abs_score_delta": 2.4313884239290928e-14,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "without_Z_vs_M4",
+    "pairs": 800,
+    "seed": 60612,
+    "max_abs_score_delta": 7.438494264988549e-15,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "full_set_order",
+    "method": "without_Z",
+    "pairs": 800,
+    "seed": 60612,
+    "max_abs_score_delta": 2.831068712794149e-15,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "without_Z_vs_M4",
+    "pairs": 800,
+    "seed": 60613,
+    "max_abs_score_delta": 1.482147737874584e-14,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "full_set_order",
+    "method": "without_Z",
+    "pairs": 800,
+    "seed": 60613,
+    "max_abs_score_delta": 1.6653345369377348e-15,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "Z_deletion",
+    "method": "collective",
+    "pairs": 256,
+    "seed": 60611,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": null,
+    "auxiliary_fixed_points": null,
+    "block_frobenius_norms": [
+      4.303091292540262,
+      0.08179260726360144,
+      3.5599606643037514
+    ],
+    "minimum_retained_eigenvalue": 0.10239115597783277,
+    "maximum_retained_eigenvalue": 1.1282484618410427
+  },
+  {
+    "control": "Z_deletion",
+    "method": "collective",
+    "pairs": 256,
+    "seed": 60612,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": null,
+    "auxiliary_fixed_points": null,
+    "block_frobenius_norms": [
+      4.270817052658685,
+      0.07947373061232249,
+      3.5259129980404738
+    ],
+    "minimum_retained_eigenvalue": 0.10185684344969764,
+    "maximum_retained_eigenvalue": 1.0530450490734664
+  },
+  {
+    "control": "Z_deletion",
+    "method": "collective",
+    "pairs": 256,
+    "seed": 60613,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": null,
+    "auxiliary_fixed_points": null,
+    "block_frobenius_norms": [
+      4.288521533601995,
+      0.08089176377776634,
+      3.614556571741725
+    ],
+    "minimum_retained_eigenvalue": 0.10279711987940496,
+    "maximum_retained_eigenvalue": 1.179460977570692
+  },
+  {
+    "control": "Z_deletion",
+    "method": "collective",
+    "pairs": 800,
+    "seed": 60611,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": null,
+    "auxiliary_fixed_points": null,
+    "block_frobenius_norms": [
+      3.698395535101034,
+      0.0739887150062014,
+      3.157015217585863
+    ],
+    "minimum_retained_eigenvalue": 0.0821492893698457,
+    "maximum_retained_eigenvalue": 1.2826815831343479
+  },
+  {
+    "control": "Z_deletion",
+    "method": "collective",
+    "pairs": 800,
+    "seed": 60612,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": null,
+    "auxiliary_fixed_points": null,
+    "block_frobenius_norms": [
+      3.698395535101034,
+      0.0739887150062014,
+      3.1570152175858626
+    ],
+    "minimum_retained_eigenvalue": 0.0821492893698457,
+    "maximum_retained_eigenvalue": 1.2826815831343479
+  },
+  {
+    "control": "full_set_order",
+    "method": "collective",
+    "pairs": 800,
+    "seed": 60612,
+    "max_abs_score_delta": 1.8318679906315083e-15,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "Z_deletion",
+    "method": "collective",
+    "pairs": 800,
+    "seed": 60613,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": null,
+    "auxiliary_fixed_points": null,
+    "block_frobenius_norms": [
+      3.698395535101034,
+      0.0739887150062014,
+      3.1570152175858626
+    ],
+    "minimum_retained_eigenvalue": 0.0821492893698457,
+    "maximum_retained_eigenvalue": 1.2826815831343479
+  },
+  {
+    "control": "full_set_order",
+    "method": "collective",
+    "pairs": 800,
+    "seed": 60613,
+    "max_abs_score_delta": 1.3877787807814457e-15,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "Z_deletion",
+    "method": "shuffled_Z",
+    "pairs": 256,
+    "seed": 60611,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": "6a2d8d982e3a7c736a6d19d4543e1c638207208d3e34d65365d76ebf59416efc",
+    "auxiliary_fixed_points": 0,
+    "block_frobenius_norms": [
+      4.303091292540262,
+      0.042408611220517575,
+      1.9808436697833822
+    ],
+    "minimum_retained_eigenvalue": 0.14912525437821927,
+    "maximum_retained_eigenvalue": 0.718718466118515
+  },
+  {
+    "control": "Z_deletion",
+    "method": "shuffled_Z",
+    "pairs": 256,
+    "seed": 60612,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": "7cb007e97e60d52947cc0d811a8eb7c7909c765528a4d9f78c15628394dba3b5",
+    "auxiliary_fixed_points": 0,
+    "block_frobenius_norms": [
+      4.270817052658685,
+      0.04129305267546129,
+      1.9442910760090448
+    ],
+    "minimum_retained_eigenvalue": 0.14879333246693147,
+    "maximum_retained_eigenvalue": 0.6630334440603342
+  },
+  {
+    "control": "Z_deletion",
+    "method": "shuffled_Z",
+    "pairs": 256,
+    "seed": 60613,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": "8dae924f44bd379904bbb6b4f2a0d1bec9a6cbe2ee62f6073b350e78ade07350",
+    "auxiliary_fixed_points": 0,
+    "block_frobenius_norms": [
+      4.288521533601995,
+      0.04156431573635039,
+      1.9938487094266826
+    ],
+    "minimum_retained_eigenvalue": 0.14784651938931143,
+    "maximum_retained_eigenvalue": 0.7157415595805657
+  },
+  {
+    "control": "Z_deletion",
+    "method": "shuffled_Z",
+    "pairs": 800,
+    "seed": 60611,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": "fa11787f75b8db74c963f93ca551caf3704f80a53f4b9a3a89426e340f7cf69f",
+    "auxiliary_fixed_points": 0,
+    "block_frobenius_norms": [
+      3.698395535101034,
+      0.023751874911613586,
+      1.119298039274577
+    ],
+    "minimum_retained_eigenvalue": 0.13656466171666504,
+    "maximum_retained_eigenvalue": 0.8208885839434853
+  },
+  {
+    "control": "Z_deletion",
+    "method": "shuffled_Z",
+    "pairs": 800,
+    "seed": 60612,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": "a1c95b281a6116d8d4e39ea5f839cf140254ac8aeff04d50ed1a05744e47b7ef",
+    "auxiliary_fixed_points": 0,
+    "block_frobenius_norms": [
+      3.698395535101034,
+      0.023751874911613586,
+      1.1192980392745773
+    ],
+    "minimum_retained_eigenvalue": 0.13656466171666504,
+    "maximum_retained_eigenvalue": 0.8208885839434853
+  },
+  {
+    "control": "full_set_order",
+    "method": "shuffled_Z",
+    "pairs": 800,
+    "seed": 60612,
+    "max_abs_score_delta": 1.5334955527634975e-15,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  },
+  {
+    "control": "Z_deletion",
+    "method": "shuffled_Z",
+    "pairs": 800,
+    "seed": 60613,
+    "max_absolute_delta": 0.0,
+    "exact_ranks": true,
+    "auxiliary_permutation_sha256": "99e6290299f3ed2f3d5b682d5e91f5d97650b9763dbf5054567252b9107ec4bd",
+    "auxiliary_fixed_points": 0,
+    "block_frobenius_norms": [
+      3.698395535101034,
+      0.023751874911613586,
+      1.1192980392745773
+    ],
+    "minimum_retained_eigenvalue": 0.13656466171666504,
+    "maximum_retained_eigenvalue": 0.8208885839434853
+  },
+  {
+    "control": "full_set_order",
+    "method": "shuffled_Z",
+    "pairs": 800,
+    "seed": 60613,
+    "max_abs_score_delta": 1.6219664500383146e-15,
+    "queries_with_rank_differences": 0,
+    "material_inversions": 0,
+    "passed": true
+  }
+]

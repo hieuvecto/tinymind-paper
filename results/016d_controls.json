@@ -1,0 +1,23 @@
+[
+  {
+    "draw": 61601,
+    "fixed_prefix": 800,
+    "shuffled_additions": 2400,
+    "added_fixed_points": 0,
+    "sha256": "a068566a21d3683bf2c3a64d2fe1a6f40333e2663d8f1685fe79e51d6fed31fa"
+  },
+  {
+    "draw": 61602,
+    "fixed_prefix": 800,
+    "shuffled_additions": 2400,
+    "added_fixed_points": 0,
+    "sha256": "6591fb7e26fdca85d52ca1b2d6614818929d4091b0979ac9bf4467fb64b5a72f"
+  },
+  {
+    "draw": 61603,
+    "fixed_prefix": 800,
+    "shuffled_additions": 2400,
+    "added_fixed_points": 0,
+    "sha256": "a2775ed01796b26ad642b56748474925508e0a4786fe312251561c7c4da1da51"
+  }
+]

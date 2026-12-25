@@ -1,0 +1,30 @@
+{
+  "official_archive_url": "https://images.cocodataset.org/annotations/annotations_trainval2017.zip",
+  "archive_bytes": 252907541,
+  "archive_sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+  "verified_caption_members": {
+    "annotations/captions_train2017.json": {
+      "sha256": "4b62086319480e0739ef390d04084515defb9c213ff13605a036061e33314317",
+      "bytes": 91865115,
+      "crc32": "cc4b2617"
+    },
+    "annotations/captions_val2017.json": {
+      "sha256": "afe3b30e403dd7f228e2373023abbd60042a6e10ec6874d3652df034d289ebb9",
+      "bytes": 3872473,
+      "crc32": "6d742f1d"
+    }
+  },
+  "published_counts": {
+    "train": [
+      118287,
+      591753
+    ],
+    "val": [
+      5000,
+      25014
+    ]
+  },
+  "selection_seed": 80801,
+  "terms_url": "https://cocodataset.org/dataset/termsofuse.htm",
+  "terms_sha256": "bd019f88ee44c29b2f19c5b99888cf5bc2e7c16f57b6e52af8ed3a60462e8bdd"
+}

@@ -1,0 +1,118 @@
+{
+  "status": "INCONCLUSIVE",
+  "locked_baseline": "M2",
+  "primary": {
+    "delta": 0.022333333333333334,
+    "ci95": [
+      -0.001674999999999999,
+      0.047
+    ],
+    "by_seed": {
+      "60611": 0.041999999999999996,
+      "60612": 0.015000000000000005,
+      "60613": 0.010000000000000004
+    }
+  },
+  "methods": {
+    "M1": {
+      "mean": 0.09366666666666668,
+      "by_seed": {
+        "60611": 0.079,
+        "60612": 0.1,
+        "60613": 0.102
+      }
+    },
+    "M2": {
+      "mean": 0.08800000000000001,
+      "by_seed": {
+        "60611": 0.07400000000000001,
+        "60612": 0.095,
+        "60613": 0.095
+      }
+    },
+    "M3": {
+      "mean": 0.11033333333333334,
+      "by_seed": {
+        "60611": 0.11599999999999999,
+        "60612": 0.11,
+        "60613": 0.105
+      }
+    },
+    "M6": {
+      "mean": 0.0033333333333333335,
+      "by_seed": {
+        "60611": 0.006000000000000001,
+        "60612": 0.0,
+        "60613": 0.004
+      }
+    },
+    "M5": {
+      "mean": 0.03200000000000001,
+      "by_seed": {
+        "60611": 0.035,
+        "60612": 0.021,
+        "60613": 0.04
+      }
+    },
+    "M4": {
+      "mean": 0.134,
+      "by_seed": {
+        "60611": 0.127,
+        "60612": 0.13,
+        "60613": 0.145
+      }
+    }
+  },
+  "seed_set": [
+    60611,
+    60612,
+    60613
+  ],
+  "pairs": 256,
+  "dimension": 32,
+  "conditional_on": "fixed target gallery and fitted seed set",
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 15061,
+  "clusters": 200,
+  "paired_chance": 0.00501,
+  "control": {
+    "flagged": false,
+    "shuffle_vs_paired": {
+      "delta": -0.107,
+      "ci95": [
+        -0.132,
+        -0.08333333333333331
+      ],
+      "by_seed": {
+        "60611": -0.11,
+        "60612": -0.11,
+        "60613": -0.10100000000000002
+      }
+    },
+    "shuffle_vs_analytic_chance": {
+      "delta": -0.0016766666666666664,
+      "ci95": [
+        -0.00401,
+        0.0013233333333333348
+      ],
+      "by_seed": {
+        "60611": 0.0009900000000000004,
+        "60612": -0.00501,
+        "60613": -0.0010099999999999992
+      }
+    },
+    "checks": "No fixed points, bijection, archived identity checks, source fold disjointness, and pre-COCO lock enforced.",
+    "interpretation": "Shuffled CCA did not trigger the registered diagnostic."
+  },
+  "historical_parity": {
+    "status": "PASS",
+    "rows": 18,
+    "max_absolute_error": 0.0,
+    "recall_at_1": {
+      "60611": 0.12,
+      "60612": 0.134,
+      "60613": 0.112
+    },
+    "mean_recall_at_1": 0.122
+  }
+}
