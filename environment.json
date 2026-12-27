@@ -1,0 +1,9 @@
+{
+  "platform_tested": "Linux x86_64",
+  "implementation": "CPython",
+  "version_tested": "3.12.14",
+  "dependencies": "Python standard library only",
+  "accelerator": "none",
+  "network": "not required",
+  "command": ["python3", "-IB", "replay.py"]
+}

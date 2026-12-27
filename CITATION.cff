@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the experiment IDs and this package's SHA256SUMS digest."
+title: "When Do Additional Teacher Targets Help? A CPU-Only Study of Cross-Modal Retrieval Under Scarce Caption Supervision"
+type: dataset
+version: "1.2"
+authors:
+  - family-names: Truong
+    given-names: Hieu Phuoc

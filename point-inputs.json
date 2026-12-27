@@ -1,0 +1,62 @@
+{
+  "EXP021A": {
+    "candidate_hits": 790,
+    "candidate_queries": 15000,
+    "comparator_hits": 226,
+    "comparator_queries": 5000
+  },
+  "EXP021B": {
+    "candidate_hits": 251,
+    "candidate_queries": 5000,
+    "comparator_hits": 236,
+    "comparator_queries": 5000
+  },
+  "EXP021C": {
+    "candidate_hits": 236,
+    "candidate_queries": 5000,
+    "comparator_hits": 250,
+    "comparator_queries": 5000
+  },
+  "EXP022A": {
+    "candidate_hits": 13720,
+    "candidate_queries": 480000,
+    "comparator_hits": 13062,
+    "comparator_queries": 480000
+  },
+  "EXP023A": {
+    "candidate_hits": 87,
+    "candidate_queries": 5000,
+    "comparator_hits": 2902,
+    "comparator_queries": 160000
+  },
+  "EXP024A": {
+    "candidate_hits": 27165,
+    "candidate_queries": 480000,
+    "comparator_hits": 14011,
+    "comparator_queries": 480000
+  },
+  "EXP025A": {
+    "candidate_hits": 14124,
+    "candidate_queries": 480000,
+    "comparator_hits": 14011,
+    "comparator_queries": 480000
+  },
+  "EXP026A": {
+    "candidate_hits": 14645,
+    "candidate_queries": 480000,
+    "comparator_hits": 14011,
+    "comparator_queries": 480000
+  },
+  "EXP027A": {
+    "candidate_hits": 16169,
+    "candidate_queries": 480000,
+    "comparator_hits": 14011,
+    "comparator_queries": 480000
+  },
+  "EXP028A": {
+    "candidate_hits": 10079,
+    "candidate_queries": 480000,
+    "comparator_hits": 14011,
+    "comparator_queries": 480000
+  }
+}

@@ -1,0 +1,11 @@
+study,documented_outcome,primary_point_recomputed,archived_gates_checked,archived_intervals,percentile_recalculated_intervals,regenerated_intervals,archived_precision_proxies,regenerated_precision_proxies,full_decision_replay,full_inference_reproduction
+EXP021A,yes,yes,yes,5,0,0,0,0,no,no
+EXP021B,yes,yes,yes,1,0,0,0,0,no,no
+EXP021C,yes,yes,yes,1,0,0,0,0,no,no
+EXP022A,yes,yes,yes,1,0,0,0,0,no,no
+EXP023A,yes,yes,yes,1,0,0,32,0,no,no
+EXP024A,yes,yes,yes,20,0,0,0,0,no,no
+EXP025A,yes,yes,yes,12,0,0,0,0,no,no
+EXP026A,yes,yes,yes,16,0,0,0,0,no,no
+EXP027A,yes,yes,yes,12,0,0,0,0,no,no
+EXP028A,yes,yes,yes,4,0,0,0,0,no,no

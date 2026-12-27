@@ -1,0 +1,992 @@
+{
+  "archive_scope": "archived_endpoints_only",
+  "studies": {
+    "EXP021A": {
+      "primary_contrast": "S3200 − D800",
+      "threshold_pp": 1,
+      "documented_outcome": {
+        "screens": [
+          "INCONCLUSIVE",
+          "INCONCLUSIVE"
+        ]
+      },
+      "intervals": [
+        {
+          "key": "D800:all",
+          "role": "primary",
+          "contrast": "S3200 − D800",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.7466666666666667,
+          "archived_interval_pp": [
+            0,
+            1.4933333333333334
+          ]
+        },
+        {
+          "key": "S800:all",
+          "role": "gate",
+          "contrast": "S3200 − S800",
+          "unit": "pp",
+          "level_percent": 98.75,
+          "archived_point_pp": 0.24666666666666667,
+          "archived_interval_pp": [
+            -0.5,
+            0.96
+          ]
+        },
+        {
+          "key": "Self:all",
+          "role": "gate",
+          "contrast": "S3200 − Self",
+          "unit": "pp",
+          "level_percent": 98.75,
+          "archived_point_pp": 0.48,
+          "archived_interval_pp": [
+            -0.14666666666666667,
+            1.1167083333333359
+          ]
+        },
+        {
+          "key": "Shuffle:all",
+          "role": "gate",
+          "contrast": "S3200 − Shuffle",
+          "unit": "pp",
+          "level_percent": 98.75,
+          "archived_point_pp": 2.453333333333333,
+          "archived_interval_pp": [
+            1.4533333333333334,
+            3.5033750000000023
+          ]
+        },
+        {
+          "key": "Student-only:all",
+          "role": "gate",
+          "contrast": "S3200 − Student-only",
+          "unit": "pp",
+          "level_percent": 98.75,
+          "archived_point_pp": 0.7133333333333334,
+          "archived_interval_pp": [
+            -0.3,
+            1.72
+          ]
+        }
+      ]
+    },
+    "EXP021B": {
+      "primary_contrast": "S − C",
+      "threshold_pp": 0,
+      "documented_outcome": {
+        "direction": "unresolved"
+      },
+      "intervals": [
+        {
+          "key": "primary:all",
+          "role": "primary",
+          "contrast": "S − C",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.3,
+          "archived_interval_pp": [
+            -0.5,
+            1.08
+          ]
+        }
+      ]
+    },
+    "EXP021C": {
+      "primary_contrast": "C-DINO − C-Mobile",
+      "threshold_pp": 0,
+      "documented_outcome": {
+        "direction": "unresolved"
+      },
+      "intervals": [
+        {
+          "key": "primary:all",
+          "role": "primary",
+          "contrast": "C-DINO − C-Mobile",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.28,
+          "archived_interval_pp": [
+            -0.74,
+            0.18
+          ]
+        }
+      ]
+    },
+    "EXP022A": {
+      "primary_contrast": "S − C-Mobile",
+      "threshold_pp": 1,
+      "documented_outcome": {
+        "direction": "unresolved",
+        "utility": "below"
+      },
+      "intervals": [
+        {
+          "key": "primary:all",
+          "role": "primary",
+          "contrast": "S − C-Mobile",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.13708333333333333,
+          "archived_interval_pp": [
+            -0.06520833333333333,
+            0.34584374999999984
+          ]
+        }
+      ]
+    },
+    "EXP023A": {
+      "primary_contrast": "Selected − Random-100",
+      "threshold_pp": 0,
+      "documented_outcome": {
+        "direction": "unresolved"
+      },
+      "intervals": [
+        {
+          "key": "primary:all",
+          "role": "primary",
+          "contrast": "Selected − Random-100",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.07375,
+          "archived_interval_pp": [
+            -0.549390625,
+            0.446875
+          ]
+        }
+      ]
+    },
+    "EXP024A": {
+      "primary_contrast": "DINO_Direct − Mobile_Direct",
+      "threshold_pp": 2,
+      "documented_outcome": {
+        "direction": "above",
+        "utility": "above"
+      },
+      "intervals": [
+        {
+          "key": "direct_gap:all",
+          "role": "primary",
+          "contrast": "DINO_Direct − Mobile_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 2.7404166666666665,
+          "archived_interval_pp": [
+            2.1062395833333336,
+            3.3814583333333332
+          ]
+        },
+        {
+          "key": "dino_head:100",
+          "role": "descriptive",
+          "contrast": "DINO_Ridge − DINO_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.64125,
+          "archived_interval_pp": [
+            -0.870015625,
+            -0.420625
+          ]
+        },
+        {
+          "key": "dino_head:200",
+          "role": "descriptive",
+          "contrast": "DINO_Ridge − DINO_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -1.179375,
+          "archived_interval_pp": [
+            -1.508765625,
+            -0.8649843750000002
+          ]
+        },
+        {
+          "key": "dino_head:400",
+          "role": "descriptive",
+          "contrast": "DINO_Ridge − DINO_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.9125,
+          "archived_interval_pp": [
+            -1.3775,
+            -0.468125
+          ]
+        },
+        {
+          "key": "dino_head:all",
+          "role": "descriptive",
+          "contrast": "DINO_Ridge − DINO_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.9110416666666666,
+          "archived_interval_pp": [
+            -1.1939687499999998,
+            -0.6445833333333333
+          ]
+        },
+        {
+          "key": "direct_gap:100",
+          "role": "descriptive",
+          "contrast": "DINO_Direct − Mobile_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 1.75125,
+          "archived_interval_pp": [
+            1.280625,
+            2.2175
+          ]
+        },
+        {
+          "key": "direct_gap:200",
+          "role": "descriptive",
+          "contrast": "DINO_Direct − Mobile_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 2.71125,
+          "archived_interval_pp": [
+            2.056875,
+            3.3837656249999997
+          ]
+        },
+        {
+          "key": "direct_gap:400",
+          "role": "descriptive",
+          "contrast": "DINO_Direct − Mobile_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 3.75875,
+          "archived_interval_pp": [
+            2.888109375,
+            4.657531249999999
+          ]
+        },
+        {
+          "key": "interaction:100",
+          "role": "descriptive",
+          "contrast": "DINO Ridge head effect − MobileNet Ridge head effect",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.42375,
+          "archived_interval_pp": [
+            -0.70375,
+            -0.13935937500000023
+          ]
+        },
+        {
+          "key": "interaction:200",
+          "role": "descriptive",
+          "contrast": "DINO Ridge head effect − MobileNet Ridge head effect",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.91375,
+          "archived_interval_pp": [
+            -1.301890625,
+            -0.5275
+          ]
+        },
+        {
+          "key": "interaction:400",
+          "role": "descriptive",
+          "contrast": "DINO Ridge head effect − MobileNet Ridge head effect",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.8025,
+          "archived_interval_pp": [
+            -1.3825156250000001,
+            -0.224375
+          ]
+        },
+        {
+          "key": "interaction:all",
+          "role": "descriptive",
+          "contrast": "DINO Ridge head effect − MobileNet Ridge head effect",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.7133333333333334,
+          "archived_interval_pp": [
+            -1.0589635416666665,
+            -0.3755989583333337
+          ]
+        },
+        {
+          "key": "mobile_head:100",
+          "role": "descriptive",
+          "contrast": "Mobile_Ridge − Mobile_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.2175,
+          "archived_interval_pp": [
+            -0.396875,
+            -0.043125
+          ]
+        },
+        {
+          "key": "mobile_head:200",
+          "role": "descriptive",
+          "contrast": "Mobile_Ridge − Mobile_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.265625,
+          "archived_interval_pp": [
+            -0.5206562499999999,
+            -0.01875
+          ]
+        },
+        {
+          "key": "mobile_head:400",
+          "role": "descriptive",
+          "contrast": "Mobile_Ridge − Mobile_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.11,
+          "archived_interval_pp": [
+            -0.5006562499999999,
+            0.2768906249999998
+          ]
+        },
+        {
+          "key": "mobile_head:all",
+          "role": "descriptive",
+          "contrast": "Mobile_Ridge − Mobile_Direct",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.19770833333333335,
+          "archived_interval_pp": [
+            -0.42854166666666665,
+            0.029166666666666667
+          ]
+        },
+        {
+          "key": "ridge_gap:100",
+          "role": "descriptive",
+          "contrast": "DINO_Ridge − Mobile_Ridge",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 1.3275,
+          "archived_interval_pp": [
+            0.95375,
+            1.7043906249999998
+          ]
+        },
+        {
+          "key": "ridge_gap:200",
+          "role": "descriptive",
+          "contrast": "DINO_Ridge − Mobile_Ridge",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 1.7975,
+          "archived_interval_pp": [
+            1.2625,
+            2.344375
+          ]
+        },
+        {
+          "key": "ridge_gap:400",
+          "role": "descriptive",
+          "contrast": "DINO_Ridge − Mobile_Ridge",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 2.95625,
+          "archived_interval_pp": [
+            2.151234375,
+            3.7662812499999996
+          ]
+        },
+        {
+          "key": "ridge_gap:all",
+          "role": "descriptive",
+          "contrast": "DINO_Ridge − Mobile_Ridge",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 2.027083333333333,
+          "archived_interval_pp": [
+            1.508328125,
+            2.5523124999999998
+          ]
+        }
+      ]
+    },
+    "EXP025A": {
+      "primary_contrast": "B − A",
+      "threshold_pp": 1,
+      "documented_outcome": {
+        "direction": "unresolved",
+        "utility": "below",
+        "attribution": "unresolved"
+      },
+      "intervals": [
+        {
+          "key": "B-A:all",
+          "role": "primary",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.023541666666666666,
+          "archived_interval_pp": [
+            -0.0375,
+            0.08354166666666667
+          ]
+        },
+        {
+          "key": "B-A:100",
+          "role": "descriptive",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.005,
+          "archived_interval_pp": [
+            -0.09,
+            0.0775
+          ]
+        },
+        {
+          "key": "B-A:200",
+          "role": "descriptive",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.0375,
+          "archived_interval_pp": [
+            -0.05875,
+            0.13375
+          ]
+        },
+        {
+          "key": "B-A:400",
+          "role": "descriptive",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.038125,
+          "archived_interval_pp": [
+            -0.07375,
+            0.151875
+          ]
+        },
+        {
+          "key": "B-C:100",
+          "role": "descriptive",
+          "contrast": "B − C",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.024375,
+          "archived_interval_pp": [
+            -0.073125,
+            0.12125
+          ]
+        },
+        {
+          "key": "B-C:200",
+          "role": "descriptive",
+          "contrast": "B − C",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.050625,
+          "archived_interval_pp": [
+            -0.061875,
+            0.163125
+          ]
+        },
+        {
+          "key": "B-C:400",
+          "role": "descriptive",
+          "contrast": "B − C",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.081875,
+          "archived_interval_pp": [
+            -0.044375,
+            0.2125
+          ]
+        },
+        {
+          "key": "B-C:all",
+          "role": "gate",
+          "contrast": "B − C",
+          "unit": "pp",
+          "level_percent": 97.5,
+          "archived_point_pp": 0.05229166666666667,
+          "archived_interval_pp": [
+            -0.03125260416666666,
+            0.14104166666666668
+          ]
+        },
+        {
+          "key": "B-D:100",
+          "role": "descriptive",
+          "contrast": "B − D",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.0225,
+          "archived_interval_pp": [
+            -0.129375,
+            0.0825
+          ]
+        },
+        {
+          "key": "B-D:200",
+          "role": "descriptive",
+          "contrast": "B − D",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.028125,
+          "archived_interval_pp": [
+            -0.093125,
+            0.15125
+          ]
+        },
+        {
+          "key": "B-D:400",
+          "role": "descriptive",
+          "contrast": "B − D",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.06125,
+          "archived_interval_pp": [
+            -0.065,
+            0.184375
+          ]
+        },
+        {
+          "key": "B-D:all",
+          "role": "gate",
+          "contrast": "B − D",
+          "unit": "pp",
+          "level_percent": 97.5,
+          "archived_point_pp": 0.022291666666666668,
+          "archived_interval_pp": [
+            -0.060208333333333336,
+            0.10375260416666682
+          ]
+        }
+      ]
+    },
+    "EXP026A": {
+      "primary_contrast": "B − A",
+      "threshold_pp": 0.5,
+      "documented_outcome": {
+        "direction": "unresolved",
+        "utility": "below"
+      },
+      "intervals": [
+        {
+          "key": "B-A:all",
+          "role": "primary",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.13208333333333333,
+          "archived_interval_pp": [
+            -0.01522395833333332,
+            0.27979166666666666
+          ]
+        },
+        {
+          "key": "B-A:100",
+          "role": "descriptive",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.074375,
+          "archived_interval_pp": [
+            -0.069375,
+            0.21875
+          ]
+        },
+        {
+          "key": "B-A:200",
+          "role": "descriptive",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.105625,
+          "archived_interval_pp": [
+            -0.08875,
+            0.294375
+          ]
+        },
+        {
+          "key": "B-A:400",
+          "role": "descriptive",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.21625,
+          "archived_interval_pp": [
+            -0.04875,
+            0.4781406249999998
+          ]
+        },
+        {
+          "key": "C-A:100",
+          "role": "descriptive",
+          "contrast": "C − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 1.75125,
+          "archived_interval_pp": [
+            1.298703125,
+            2.2325312499999996
+          ]
+        },
+        {
+          "key": "C-A:200",
+          "role": "descriptive",
+          "contrast": "C − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 2.71125,
+          "archived_interval_pp": [
+            2.07059375,
+            3.3906562499999997
+          ]
+        },
+        {
+          "key": "C-A:400",
+          "role": "descriptive",
+          "contrast": "C − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 3.75875,
+          "archived_interval_pp": [
+            2.891234375,
+            4.65690625
+          ]
+        },
+        {
+          "key": "C-A:all",
+          "role": "descriptive",
+          "contrast": "C − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 2.7404166666666665,
+          "archived_interval_pp": [
+            2.123947916666667,
+            3.3860572916666665
+          ]
+        },
+        {
+          "key": "D-B:100",
+          "role": "descriptive",
+          "contrast": "D − B",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 1.675,
+          "archived_interval_pp": [
+            1.24684375,
+            2.1250156249999996
+          ]
+        },
+        {
+          "key": "D-B:200",
+          "role": "descriptive",
+          "contrast": "D − B",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 2.789375,
+          "archived_interval_pp": [
+            2.144984375,
+            3.4537812499999996
+          ]
+        },
+        {
+          "key": "D-B:400",
+          "role": "descriptive",
+          "contrast": "D − B",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 4.16625,
+          "archived_interval_pp": [
+            3.262484375,
+            5.100640625
+          ]
+        },
+        {
+          "key": "D-B:all",
+          "role": "descriptive",
+          "contrast": "D − B",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 2.876875,
+          "archived_interval_pp": [
+            2.2616510416666666,
+            3.5220885416666663
+          ]
+        },
+        {
+          "key": "interaction:100",
+          "role": "descriptive",
+          "contrast": "(C−A) − (D−B)",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.07625,
+          "archived_interval_pp": [
+            -0.1625,
+            0.313125
+          ]
+        },
+        {
+          "key": "interaction:200",
+          "role": "descriptive",
+          "contrast": "(C−A) − (D−B)",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.078125,
+          "archived_interval_pp": [
+            -0.380625,
+            0.2325
+          ]
+        },
+        {
+          "key": "interaction:400",
+          "role": "descriptive",
+          "contrast": "(C−A) − (D−B)",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.4075,
+          "archived_interval_pp": [
+            -0.878125,
+            0.053125
+          ]
+        },
+        {
+          "key": "interaction:all",
+          "role": "descriptive",
+          "contrast": "(C−A) − (D−B)",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.13645833333333332,
+          "archived_interval_pp": [
+            -0.3843854166666667,
+            0.1108385416666666
+          ]
+        }
+      ]
+    },
+    "EXP027A": {
+      "primary_contrast": "C − A",
+      "threshold_pp": 1,
+      "documented_outcome": {
+        "direction": "above",
+        "utility": "below",
+        "attribution": "unresolved"
+      },
+      "intervals": [
+        {
+          "key": "C-A:all",
+          "role": "primary",
+          "contrast": "C − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.44958333333333333,
+          "archived_interval_pp": [
+            0.12810416666666669,
+            0.7689635416666666
+          ]
+        },
+        {
+          "key": "C-A:100",
+          "role": "descriptive",
+          "contrast": "C − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.4175,
+          "archived_interval_pp": [
+            0.12625,
+            0.72875
+          ]
+        },
+        {
+          "key": "C-A:200",
+          "role": "descriptive",
+          "contrast": "C − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.475,
+          "archived_interval_pp": [
+            0.12809375,
+            0.824375
+          ]
+        },
+        {
+          "key": "C-A:400",
+          "role": "descriptive",
+          "contrast": "C − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.45625,
+          "archived_interval_pp": [
+            -0.005015624999999986,
+            0.9150156249999998
+          ]
+        },
+        {
+          "key": "C-B:100",
+          "role": "descriptive",
+          "contrast": "C − B",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.556875,
+          "archived_interval_pp": [
+            0.294375,
+            0.8343906249999997
+          ]
+        },
+        {
+          "key": "C-B:200",
+          "role": "descriptive",
+          "contrast": "C − B",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.570625,
+          "archived_interval_pp": [
+            0.31748437500000004,
+            0.835625
+          ]
+        },
+        {
+          "key": "C-B:400",
+          "role": "descriptive",
+          "contrast": "C − B",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.403125,
+          "archived_interval_pp": [
+            0.1925,
+            0.6200156249999997
+          ]
+        },
+        {
+          "key": "C-B:all",
+          "role": "gate",
+          "contrast": "C − B",
+          "unit": "pp",
+          "level_percent": 97.5,
+          "archived_point_pp": 0.5102083333333334,
+          "archived_interval_pp": [
+            0.28915625,
+            0.736875
+          ]
+        },
+        {
+          "key": "C-D:100",
+          "role": "descriptive",
+          "contrast": "C − D",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.425,
+          "archived_interval_pp": [
+            0.163125,
+            0.7025156249999998
+          ]
+        },
+        {
+          "key": "C-D:200",
+          "role": "descriptive",
+          "contrast": "C − D",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.460625,
+          "archived_interval_pp": [
+            0.20625,
+            0.7175156249999998
+          ]
+        },
+        {
+          "key": "C-D:400",
+          "role": "descriptive",
+          "contrast": "C − D",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": 0.394375,
+          "archived_interval_pp": [
+            0.181234375,
+            0.6175
+          ]
+        },
+        {
+          "key": "C-D:all",
+          "role": "gate",
+          "contrast": "C − D",
+          "unit": "pp",
+          "level_percent": 97.5,
+          "archived_point_pp": 0.4266666666666667,
+          "archived_interval_pp": [
+            0.20645572916666666,
+            0.6560416666666666
+          ]
+        }
+      ]
+    },
+    "EXP028A": {
+      "primary_contrast": "B − A",
+      "threshold_pp": 0.5,
+      "documented_outcome": {
+        "direction": "below",
+        "utility": "below"
+      },
+      "intervals": [
+        {
+          "key": "B-A:all",
+          "role": "primary",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.8191666666666667,
+          "archived_interval_pp": [
+            -1.1677135416666666,
+            -0.48895312500000004
+          ]
+        },
+        {
+          "key": "B-A:100",
+          "role": "descriptive",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.593125,
+          "archived_interval_pp": [
+            -0.870625,
+            -0.330625
+          ]
+        },
+        {
+          "key": "B-A:200",
+          "role": "descriptive",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -0.79125,
+          "archived_interval_pp": [
+            -1.135,
+            -0.4581093750000002
+          ]
+        },
+        {
+          "key": "B-A:400",
+          "role": "descriptive",
+          "contrast": "B − A",
+          "unit": "pp",
+          "level_percent": 95,
+          "archived_point_pp": -1.073125,
+          "archived_interval_pp": [
+            -1.609375,
+            -0.569375
+          ]
+        }
+      ]
+    }
+  },
+  "precision_proxies": {
+    "study": "EXP023A",
+    "distributions": 32,
+    "archived_half_width_pp": [
+      0.43516129032258066,
+      0.522108870967742,
+      0.6319435483870965
+    ],
+    "archived_spanning_zero": 29
+  }
+}
